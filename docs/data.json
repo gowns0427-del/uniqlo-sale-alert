@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-11-29T12:41:22+09:00",
+ "updatedAt": "2026-11-29T22:15:45+09:00",
  "bigSaleThreshold": 80,
  "status": {
   "limitedOfferCount": 84,
-  "discountCount": 363,
+  "discountCount": 358,
   "bigSale": true
  },
  "flagCounts": [
@@ -20,7 +20,7 @@
   {
    "code": "discount",
    "name": "가격인하",
-   "count": 363
+   "count": 358
   },
   {
    "code": "colorSizeLimitedPrice",
@@ -45,22 +45,22 @@
   {
    "code": "onlineOnly",
    "name": "온라인단독",
-   "count": 179
+   "count": 176
   },
   {
    "code": "limitedStore",
    "name": "일부매장제품",
-   "count": 336
+   "count": 337
   },
   {
    "code": "extraLargeStoreOnly",
    "name": "리사이클 소재",
-   "count": 219
+   "count": 220
   },
   {
    "code": "unisex",
    "name": "UNISEX",
-   "count": 289
+   "count": 291
   }
  ],
  "periods": [
@@ -100,7 +100,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/492179/item/krgoods_56_492179_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E492179-000/00",
      "rating": 4.7,
-     "reviews": 25
+     "reviews": 27
     },
     {
      "id": "E491889-000",
@@ -120,7 +120,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/490468/item/krgoods_15_490468_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E490468-000/00",
      "rating": 5,
-     "reviews": 10
+     "reviews": 11
     },
     {
      "id": "E489455-000",
@@ -150,14 +150,14 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/489110/item/krgoods_27_489110_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E489110-000/00",
      "rating": 4.8,
-     "reviews": 93
+     "reviews": 95
     },
     {
      "id": "E488964-000",
      "name": "히트텍삭스(소프트플러피)",
      "gender": "WOMEN",
      "price": 5900,
-     "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488964/item/goods_17_488964_3x4.jpg",
+     "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488964/item/goods_32_488964_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E488964-000/00",
      "rating": 5,
      "reviews": 1
@@ -200,7 +200,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488795/item/krgoods_18_488795_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E488795-000/00",
      "rating": 4.9,
-     "reviews": 10
+     "reviews": 11
     },
     {
      "id": "E488794-000",
@@ -280,7 +280,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/487263/item/krgoods_58_487263_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E487263-000/00",
      "rating": 4.7,
-     "reviews": 12
+     "reviews": 13
     },
     {
      "id": "E487261-000",
@@ -290,7 +290,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/487261/item/krgoods_09_487261_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E487261-000/00",
      "rating": 4.9,
-     "reviews": 62
+     "reviews": 68
     },
     {
      "id": "E487153-000",
@@ -360,7 +360,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/487136/item/goods_31_487136_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E487136-000/00",
      "rating": 4.5,
-     "reviews": 11
+     "reviews": 12
     },
     {
      "id": "E487133-000",
@@ -490,7 +490,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486615/item/krgoods_57_486615_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E486615-000/00",
      "rating": 5,
-     "reviews": 15
+     "reviews": 16
     },
     {
      "id": "E486444-000",
@@ -600,7 +600,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/480727/item/goods_32_480727_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E480727-000/00",
      "rating": 4.8,
-     "reviews": 84
+     "reviews": 85
     },
     {
      "id": "E480726-000",
@@ -740,7 +740,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/470118/item/goods_01_470118_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E470118-000/00",
      "rating": 4.8,
-     "reviews": 659
+     "reviews": 660
     },
     {
      "id": "E469956-000",
@@ -750,7 +750,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/469956/item/krgoods_30_469956_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E469956-000/00",
      "rating": 4.7,
-     "reviews": 342
+     "reviews": 344
     },
     {
      "id": "E469871-000",
@@ -770,7 +770,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/469836/item/goods_09_469836_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E469836-000/00",
      "rating": 4.8,
-     "reviews": 505
+     "reviews": 510
     },
     {
      "id": "E469742-000",
@@ -780,7 +780,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/469742/item/krgoods_02_469742_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E469742-000/00",
      "rating": 4.8,
-     "reviews": 415
+     "reviews": 419
     },
     {
      "id": "E469740-000",
@@ -790,7 +790,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/469740/item/krgoods_11_469740_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E469740-000/00",
      "rating": 4.8,
-     "reviews": 325
+     "reviews": 326
     },
     {
      "id": "E469700-000",
@@ -850,7 +850,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/462236/item/goods_58_462236_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E462236-000/00",
      "rating": 4.8,
-     "reviews": 56
+     "reviews": 57
     },
     {
      "id": "E461013-000",
@@ -860,7 +860,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/461013/item/goods_09_461013_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E461013-000/00",
      "rating": 4.8,
-     "reviews": 430
+     "reviews": 432
     },
     {
      "id": "E461003-000",
@@ -870,7 +870,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/461003/item/krgoods_08_461003_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E461003-000/00",
      "rating": 4.8,
-     "reviews": 505
+     "reviews": 507
     },
     {
      "id": "E460490-000",
@@ -900,7 +900,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/450543/item/krgoods_09_450543_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E450543-000/00",
      "rating": 4.5,
-     "reviews": 242
+     "reviews": 244
     },
     {
      "id": "E450195-000",
@@ -910,7 +910,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/450195/item/krgoods_09_450195_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E450195-000/00",
      "rating": 4.7,
-     "reviews": 1078
+     "reviews": 1081
     }
    ],
    "count": 84
@@ -985,7 +985,7 @@
    "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/492123/item/krgoods_57_492123_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E492123-000/00",
    "rating": 4.9,
-   "reviews": 30,
+   "reviews": 31,
    "since": "2026/11/24",
    "sinceTs": 1795453200
   },
@@ -1066,7 +1066,7 @@
    "name": "GU브로드클로스파자마(긴팔)",
    "gender": "MEN",
    "price": 19900,
-   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491919/item/krgoods_65_491919_3x4.jpg",
+   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491919/item/krgoods_73_491919_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E491919-000/00",
    "rating": 3.6,
    "reviews": 3,
@@ -1405,7 +1405,7 @@
    "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491361/item/krgoods_49_491361_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E491361-000/00",
    "rating": 5,
-   "reviews": 1,
+   "reviews": 2,
    "since": "2026/11/24",
    "sinceTs": 1795453200
   },
@@ -1465,7 +1465,7 @@
    "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491087/item/krgoods_09_491087_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E491087-000/00",
    "rating": 4.8,
-   "reviews": 66,
+   "reviews": 68,
    "since": "2026/11/24",
    "sinceTs": 1795453200
   },
@@ -1476,8 +1476,8 @@
    "price": 29900,
    "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/489508/item/krgoods_16_489508_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E489508-000/00",
-   "rating": 3.7,
-   "reviews": 8,
+   "rating": 3.8,
+   "reviews": 9,
    "since": "2026/11/24",
    "sinceTs": 1795453200
   },
@@ -1488,8 +1488,8 @@
    "price": 19900,
    "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/489508/item/krgoods_64_489508_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E489508-000/01",
-   "rating": 3.7,
-   "reviews": 8,
+   "rating": 3.8,
+   "reviews": 9,
    "since": "2026/11/24",
    "sinceTs": 1795453200
   },
@@ -1512,8 +1512,8 @@
    "price": 149000,
    "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/489429/item/krgoods_57_489429_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E489429-000/00",
-   "rating": 0,
-   "reviews": 0,
+   "rating": 5,
+   "reviews": 1,
    "since": "2026/11/24",
    "sinceTs": 1795453200
   },
@@ -1524,8 +1524,8 @@
    "price": 19900,
    "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/489407/item/krgoods_32_489407_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E489407-000/00",
-   "rating": 0,
-   "reviews": 0,
+   "rating": 5,
+   "reviews": 1,
    "since": "2026/11/24",
    "sinceTs": 1795453200
   },
@@ -1549,7 +1549,7 @@
    "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/489190/item/krgoods_09_489190_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E489190-000/00",
    "rating": 4.9,
-   "reviews": 58,
+   "reviews": 59,
    "since": "2026/11/24",
    "sinceTs": 1795453200
   },
@@ -1620,8 +1620,8 @@
    "price": 49900,
    "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488441/item/krgoods_69_488441_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E488441-000/00",
-   "rating": 4.5,
-   "reviews": 5,
+   "rating": 4.6,
+   "reviews": 6,
    "since": "2026/11/24",
    "sinceTs": 1795453200
   },
@@ -1632,8 +1632,8 @@
    "price": 29900,
    "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488440/item/krgoods_05_488440_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E488440-000/00",
-   "rating": 3,
-   "reviews": 1,
+   "rating": 4,
+   "reviews": 2,
    "since": "2026/11/24",
    "sinceTs": 1795453200
   }
@@ -1648,7 +1648,7 @@
    "end": 1796317200,
    "firstSeen": "2026-11-27T07:16:10+09:00",
    "maxCount": 84,
-   "lastSeen": "2026-11-29T12:41:22+09:00"
+   "lastSeen": "2026-11-29T22:15:45+09:00"
   },
   {
    "key": "limitedOffer:1795107600:1795712400",
