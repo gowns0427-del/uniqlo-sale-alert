@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-11-30T12:21:46+09:00",
+ "updatedAt": "2026-12-01T00:15:38+09:00",
  "bigSaleThreshold": 80,
  "status": {
   "limitedOfferCount": 84,
-  "discountCount": 352,
+  "discountCount": 376,
   "bigSale": true
  },
  "flagCounts": [
@@ -20,12 +20,12 @@
   {
    "code": "discount",
    "name": "가격인하",
-   "count": 352
+   "count": 376
   },
   {
    "code": "colorSizeLimitedPrice",
    "name": "옵션할인",
-   "count": 45
+   "count": 50
   },
   {
    "code": "salesStart",
@@ -40,27 +40,27 @@
   {
    "code": "comingSoon",
    "name": "판매예정",
-   "count": 239
+   "count": 241
   },
   {
    "code": "onlineOnly",
    "name": "온라인단독",
-   "count": 176
+   "count": 180
   },
   {
    "code": "limitedStore",
    "name": "일부매장제품",
-   "count": 358
+   "count": 369
   },
   {
    "code": "extraLargeStoreOnly",
    "name": "리사이클 소재",
-   "count": 217
+   "count": 226
   },
   {
    "code": "unisex",
    "name": "UNISEX",
-   "count": 288
+   "count": 294
   }
  ],
  "periods": [
@@ -79,8 +79,8 @@
      "price": 5900,
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/492545/item/krgoods_08_492545_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E492545-000/00",
-     "rating": 5,
-     "reviews": 1
+     "rating": 4.5,
+     "reviews": 2
     },
     {
      "id": "E492318-000",
@@ -99,7 +99,7 @@
      "price": 99900,
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/492179/item/krgoods_56_492179_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E492179-000/00",
-     "rating": 4.7,
+     "rating": 4.9,
      "reviews": 27
     },
     {
@@ -139,8 +139,8 @@
      "price": 5900,
      "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/489163/item/goods_17_489163_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E489163-000/00",
-     "rating": 0,
-     "reviews": 0
+     "rating": 5,
+     "reviews": 1
     },
     {
      "id": "E489110-000",
@@ -149,8 +149,8 @@
      "price": 69900,
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/489110/item/krgoods_27_489110_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E489110-000/00",
-     "rating": 4.8,
-     "reviews": 97
+     "rating": 4.9,
+     "reviews": 98
     },
     {
      "id": "E488964-000",
@@ -210,7 +210,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488794/item/krgoods_38_488794_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E488794-000/00",
      "rating": 4.9,
-     "reviews": 15
+     "reviews": 16
     },
     {
      "id": "E488775-000",
@@ -250,7 +250,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488109/item/goods_30_488109_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E488109-000/00",
      "rating": 5,
-     "reviews": 1
+     "reviews": 2
     },
     {
      "id": "E487961-000",
@@ -290,7 +290,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/487261/item/krgoods_09_487261_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E487261-000/00",
      "rating": 4.9,
-     "reviews": 69
+     "reviews": 75
     },
     {
      "id": "E487153-000",
@@ -319,8 +319,8 @@
      "price": 5900,
      "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/487149/item/goods_30_487149_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E487149-000/00",
-     "rating": 0,
-     "reviews": 0
+     "rating": 5,
+     "reviews": 1
     },
     {
      "id": "E487144-000",
@@ -349,15 +349,15 @@
      "price": 5900,
      "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/487137/item/goods_14_487137_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E487137-000/00",
-     "rating": 0,
-     "reviews": 0
+     "rating": 5,
+     "reviews": 1
     },
     {
      "id": "E487136-000",
      "name": "히트텍삭스(페어아일)",
      "gender": "WOMEN",
      "price": 5900,
-     "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/487136/item/goods_31_487136_3x4.jpg",
+     "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/487136/item/goods_69_487136_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E487136-000/00",
      "rating": 4.5,
      "reviews": 12
@@ -370,7 +370,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/487133/item/goods_01_487133_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E487133-000/00",
      "rating": 5,
-     "reviews": 4
+     "reviews": 5
     },
     {
      "id": "E486957-000",
@@ -440,7 +440,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486939/item/krgoods_11_486939_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E486939-000/00",
      "rating": 5,
-     "reviews": 11
+     "reviews": 12
     },
     {
      "id": "E486760-000",
@@ -449,8 +449,8 @@
      "price": 59900,
      "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/486760/item/goods_32_486760_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E486760-000/00",
-     "rating": 4.7,
-     "reviews": 15
+     "rating": 4.6,
+     "reviews": 17
     },
     {
      "id": "E486660-000",
@@ -460,7 +460,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486660/item/krgoods_30_486660_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E486660-000/00",
      "rating": 5,
-     "reviews": 8
+     "reviews": 9
     },
     {
      "id": "E486629-000",
@@ -490,7 +490,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486615/item/krgoods_57_486615_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E486615-000/00",
      "rating": 5,
-     "reviews": 17
+     "reviews": 18
     },
     {
      "id": "E486444-000",
@@ -607,7 +607,7 @@
      "name": "히트텍삭스(립)",
      "gender": "WOMEN",
      "price": 5900,
-     "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/480726/item/goods_00_480726_3x4.jpg",
+     "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/480726/item/goods_07_480726_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E480726-000/00",
      "rating": 4.9,
      "reviews": 28
@@ -620,7 +620,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/480721/item/goods_38_480721_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E480721-000/00",
      "rating": 4.8,
-     "reviews": 18
+     "reviews": 19
     },
     {
      "id": "E480717-000",
@@ -637,7 +637,7 @@
      "name": "히트텍삭스(립커프롤)",
      "gender": "WOMEN",
      "price": 5900,
-     "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/480716/item/goods_08_480716_3x4.jpg",
+     "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/480716/item/goods_00_480716_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E480716-000/00",
      "rating": 4.8,
      "reviews": 10
@@ -700,7 +700,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/478168/item/krgoods_03_478168_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E478168-000/00",
      "rating": 4.8,
-     "reviews": 194
+     "reviews": 197
     },
     {
      "id": "E478141-000",
@@ -710,7 +710,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/478141/item/krgoods_09_478141_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E478141-000/00",
      "rating": 4.8,
-     "reviews": 135
+     "reviews": 136
     },
     {
      "id": "E478127-000",
@@ -720,7 +720,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/478127/item/krgoods_09_478127_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E478127-000/00",
      "rating": 4.9,
-     "reviews": 292
+     "reviews": 294
     },
     {
      "id": "E470118-001",
@@ -730,7 +730,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/470118001/item/krgoods_53_470118001_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E470118-001/00",
      "rating": 5,
-     "reviews": 4
+     "reviews": 5
     },
     {
      "id": "E470118-000",
@@ -750,7 +750,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/469956/item/krgoods_30_469956_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E469956-000/00",
      "rating": 4.7,
-     "reviews": 346
+     "reviews": 347
     },
     {
      "id": "E469871-000",
@@ -760,7 +760,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/469871/item/krgoods_11_469871_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E469871-000/00",
      "rating": 4.8,
-     "reviews": 481
+     "reviews": 482
     },
     {
      "id": "E469836-000",
@@ -770,7 +770,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/469836/item/goods_09_469836_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E469836-000/00",
      "rating": 4.8,
-     "reviews": 515
+     "reviews": 518
     },
     {
      "id": "E469742-000",
@@ -780,7 +780,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/469742/item/krgoods_02_469742_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E469742-000/00",
      "rating": 4.8,
-     "reviews": 421
+     "reviews": 424
     },
     {
      "id": "E469740-000",
@@ -790,14 +790,14 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/469740/item/krgoods_11_469740_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E469740-000/00",
      "rating": 4.8,
-     "reviews": 328
+     "reviews": 331
     },
     {
      "id": "E469700-000",
      "name": "히트텍삭스",
      "gender": "WOMEN",
      "price": 5900,
-     "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/469700/item/goods_11_469700_3x4.jpg",
+     "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/469700/item/goods_19_469700_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E469700-000/00",
      "rating": 4.5,
      "reviews": 32
@@ -810,7 +810,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/465734/item/krgoods_03_465734_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E465734-000/00",
      "rating": 4.7,
-     "reviews": 294
+     "reviews": 299
     },
     {
      "id": "E464329-000",
@@ -840,7 +840,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/462237/item/goods_25_462237_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E462237-000/00",
      "rating": 4.8,
-     "reviews": 83
+     "reviews": 84
     },
     {
      "id": "E462236-000",
@@ -860,7 +860,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/461013/item/goods_09_461013_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E461013-000/00",
      "rating": 4.8,
-     "reviews": 434
+     "reviews": 436
     },
     {
      "id": "E461003-000",
@@ -870,14 +870,14 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/461003/item/krgoods_08_461003_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E461003-000/00",
      "rating": 4.8,
-     "reviews": 510
+     "reviews": 512
     },
     {
      "id": "E460490-000",
      "name": "히트텍삭스(크루프릴)",
      "gender": "WOMEN",
      "price": 5900,
-     "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/460490/item/goods_00_460490_3x4.jpg",
+     "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/460490/item/goods_31_460490_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E460490-000/00",
      "rating": 4.3,
      "reviews": 31
@@ -890,7 +890,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/458788/item/goods_09_458788_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E458788-000/00",
      "rating": 4.8,
-     "reviews": 149
+     "reviews": 151
     },
     {
      "id": "E450543-000",
@@ -899,8 +899,8 @@
      "price": 99900,
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/450543/item/krgoods_09_450543_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E450543-000/00",
-     "rating": 4.5,
-     "reviews": 245
+     "rating": 4.6,
+     "reviews": 246
     },
     {
      "id": "E450195-000",
@@ -910,7 +910,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/450195/item/krgoods_09_450195_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E450195-000/00",
      "rating": 4.7,
-     "reviews": 1083
+     "reviews": 1089
     }
    ],
    "count": 84
@@ -924,8 +924,8 @@
    "price": 149000,
    "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/492561/item/krgoods_56_492561_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E492561-000/00",
-   "rating": 4,
-   "reviews": 2,
+   "rating": 4.3,
+   "reviews": 3,
    "since": "2026/11/27",
    "sinceTs": 1795716785
   },
@@ -1153,7 +1153,7 @@
    "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491886/item/krgoods_06_491886_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E491886-000/00",
    "rating": 4.6,
-   "reviews": 12,
+   "reviews": 13,
    "since": "2026/11/24",
    "sinceTs": 1795453200
   },
@@ -1296,8 +1296,8 @@
    "price": 59900,
    "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491812/item/krgoods_09_491812_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E491812-000/00",
-   "rating": 4.3,
-   "reviews": 3,
+   "rating": 4.5,
+   "reviews": 4,
    "since": "2026/11/24",
    "sinceTs": 1795453200
   },
@@ -1357,7 +1357,7 @@
    "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491779/item/krgoods_03_491779_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E491779-000/00",
    "rating": 4.7,
-   "reviews": 12,
+   "reviews": 13,
    "since": "2026/11/24",
    "sinceTs": 1795453200
   },
@@ -1429,7 +1429,7 @@
    "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491292/item/krgoods_57_491292_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E491292-000/00",
    "rating": 4.8,
-   "reviews": 36,
+   "reviews": 38,
    "since": "2026/11/24",
    "sinceTs": 1795453200
   },
@@ -1465,7 +1465,7 @@
    "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491087/item/krgoods_09_491087_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E491087-000/00",
    "rating": 4.8,
-   "reviews": 72,
+   "reviews": 73,
    "since": "2026/11/24",
    "sinceTs": 1795453200
   },
@@ -1570,7 +1570,7 @@
    "name": "윈드블럭후리스재킷",
    "gender": "UNISEX",
    "price": 59900,
-   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488774/item/krgoods_36_488774_3x4.jpg",
+   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488774/item/krgoods_26_488774_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E488774-000/00",
    "rating": 5,
    "reviews": 16,
@@ -1582,10 +1582,10 @@
    "name": "램스울V넥가디건",
    "gender": "UNISEX",
    "price": 39900,
-   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488760/item/krgoods_07_488760_3x4.jpg",
+   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488760/item/krgoods_09_488760_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E488760-000/00",
    "rating": 4.9,
-   "reviews": 46,
+   "reviews": 47,
    "since": "2026/11/24",
    "sinceTs": 1795453200
   },
@@ -1614,6 +1614,18 @@
    "sinceTs": 1795453200
   },
   {
+   "id": "E488459-000",
+   "name": "후드롱코트(오버사이즈핏)",
+   "gender": "UNISEX",
+   "price": 59900,
+   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488459/item/krgoods_08_488459_3x4.jpg",
+   "url": "https://www.uniqlo.com/kr/ko/products/E488459-000/00",
+   "rating": 4.7,
+   "reviews": 12,
+   "since": "2026/11/24",
+   "sinceTs": 1795453200
+  },
+  {
    "id": "E488441-000",
    "name": "울캐시미어스톨",
    "gender": "UNISEX",
@@ -1622,18 +1634,6 @@
    "url": "https://www.uniqlo.com/kr/ko/products/E488441-000/00",
    "rating": 4.6,
    "reviews": 6,
-   "since": "2026/11/24",
-   "sinceTs": 1795453200
-  },
-  {
-   "id": "E488440-000",
-   "name": "울캐시미어비니",
-   "gender": "UNISEX",
-   "price": 29900,
-   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488440/item/krgoods_05_488440_3x4.jpg",
-   "url": "https://www.uniqlo.com/kr/ko/products/E488440-000/00",
-   "rating": 4,
-   "reviews": 2,
    "since": "2026/11/24",
    "sinceTs": 1795453200
   }
@@ -1648,7 +1648,7 @@
    "end": 1796317200,
    "firstSeen": "2026-11-27T07:16:10+09:00",
    "maxCount": 84,
-   "lastSeen": "2026-11-30T12:21:46+09:00"
+   "lastSeen": "2026-12-01T00:15:38+09:00"
   },
   {
    "key": "limitedOffer:1795107600:1795712400",
