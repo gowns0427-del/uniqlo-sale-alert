@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-01T00:15:38+09:00",
+ "updatedAt": "2026-12-01T15:45:23+09:00",
  "bigSaleThreshold": 80,
  "status": {
   "limitedOfferCount": 84,
-  "discountCount": 376,
+  "discountCount": 351,
   "bigSale": true
  },
  "flagCounts": [
@@ -20,12 +20,12 @@
   {
    "code": "discount",
    "name": "가격인하",
-   "count": 376
+   "count": 351
   },
   {
    "code": "colorSizeLimitedPrice",
    "name": "옵션할인",
-   "count": 50
+   "count": 45
   },
   {
    "code": "salesStart",
@@ -45,22 +45,22 @@
   {
    "code": "onlineOnly",
    "name": "온라인단독",
-   "count": 180
+   "count": 175
   },
   {
    "code": "limitedStore",
    "name": "일부매장제품",
-   "count": 369
+   "count": 355
   },
   {
    "code": "extraLargeStoreOnly",
    "name": "리사이클 소재",
-   "count": 226
+   "count": 215
   },
   {
    "code": "unisex",
    "name": "UNISEX",
-   "count": 294
+   "count": 286
   }
  ],
  "periods": [
@@ -100,7 +100,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/492179/item/krgoods_56_492179_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E492179-000/00",
      "rating": 4.9,
-     "reviews": 27
+     "reviews": 30
     },
     {
      "id": "E491889-000",
@@ -120,7 +120,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/490468/item/krgoods_15_490468_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E490468-000/00",
      "rating": 5,
-     "reviews": 11
+     "reviews": 12
     },
     {
      "id": "E489455-000",
@@ -150,14 +150,14 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/489110/item/krgoods_27_489110_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E489110-000/00",
      "rating": 4.9,
-     "reviews": 98
+     "reviews": 100
     },
     {
      "id": "E488964-000",
      "name": "히트텍삭스(소프트플러피)",
      "gender": "WOMEN",
      "price": 5900,
-     "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488964/item/goods_68_488964_3x4.jpg",
+     "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488964/item/goods_32_488964_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E488964-000/00",
      "rating": 5,
      "reviews": 1
@@ -167,7 +167,7 @@
      "name": "히트텍삭스(룸라인)",
      "gender": "WOMEN",
      "price": 5900,
-     "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488963/item/goods_02_488963_3x4.jpg",
+     "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488963/item/goods_13_488963_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E488963-000/00",
      "rating": 5,
      "reviews": 1
@@ -200,7 +200,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488795/item/krgoods_18_488795_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E488795-000/00",
      "rating": 4.9,
-     "reviews": 11
+     "reviews": 12
     },
     {
      "id": "E488794-000",
@@ -210,7 +210,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488794/item/krgoods_38_488794_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E488794-000/00",
      "rating": 4.9,
-     "reviews": 16
+     "reviews": 17
     },
     {
      "id": "E488775-000",
@@ -279,8 +279,8 @@
      "price": 49900,
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/487263/item/krgoods_58_487263_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E487263-000/00",
-     "rating": 4.7,
-     "reviews": 13
+     "rating": 4.8,
+     "reviews": 17
     },
     {
      "id": "E487261-000",
@@ -290,7 +290,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/487261/item/krgoods_09_487261_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E487261-000/00",
      "rating": 4.9,
-     "reviews": 75
+     "reviews": 80
     },
     {
      "id": "E487153-000",
@@ -340,7 +340,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/487141/item/goods_08_487141_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E487141-000/00",
      "rating": 5,
-     "reviews": 9
+     "reviews": 10
     },
     {
      "id": "E487137-000",
@@ -430,7 +430,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486940/item/krgoods_01_486940_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E486940-000/00",
      "rating": 5,
-     "reviews": 2
+     "reviews": 3
     },
     {
      "id": "E486939-000",
@@ -450,7 +450,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/486760/item/goods_32_486760_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E486760-000/00",
      "rating": 4.6,
-     "reviews": 17
+     "reviews": 19
     },
     {
      "id": "E486660-000",
@@ -480,7 +480,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486622/item/krgoods_71_486622_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E486622-000/00",
      "rating": 4.9,
-     "reviews": 22
+     "reviews": 23
     },
     {
      "id": "E486615-000",
@@ -500,7 +500,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/486444/item/goods_01_486444_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E486444-000/00",
      "rating": 5,
-     "reviews": 11
+     "reviews": 12
     },
     {
      "id": "E486443-000",
@@ -590,7 +590,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/480729/item/goods_60_480729_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E480729-000/00",
      "rating": 5,
-     "reviews": 15
+     "reviews": 16
     },
     {
      "id": "E480727-000",
@@ -600,7 +600,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/480727/item/goods_32_480727_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E480727-000/00",
      "rating": 4.8,
-     "reviews": 85
+     "reviews": 87
     },
     {
      "id": "E480726-000",
@@ -610,7 +610,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/480726/item/goods_07_480726_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E480726-000/00",
      "rating": 4.9,
-     "reviews": 28
+     "reviews": 29
     },
     {
      "id": "E480721-000",
@@ -700,7 +700,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/478168/item/krgoods_03_478168_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E478168-000/00",
      "rating": 4.8,
-     "reviews": 197
+     "reviews": 199
     },
     {
      "id": "E478141-000",
@@ -720,7 +720,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/478127/item/krgoods_09_478127_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E478127-000/00",
      "rating": 4.9,
-     "reviews": 294
+     "reviews": 296
     },
     {
      "id": "E470118-001",
@@ -740,7 +740,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/470118/item/goods_01_470118_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E470118-000/00",
      "rating": 4.8,
-     "reviews": 660
+     "reviews": 663
     },
     {
      "id": "E469956-000",
@@ -750,7 +750,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/469956/item/krgoods_30_469956_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E469956-000/00",
      "rating": 4.7,
-     "reviews": 347
+     "reviews": 354
     },
     {
      "id": "E469871-000",
@@ -760,7 +760,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/469871/item/krgoods_11_469871_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E469871-000/00",
      "rating": 4.8,
-     "reviews": 482
+     "reviews": 483
     },
     {
      "id": "E469836-000",
@@ -770,7 +770,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/469836/item/goods_09_469836_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E469836-000/00",
      "rating": 4.8,
-     "reviews": 518
+     "reviews": 523
     },
     {
      "id": "E469742-000",
@@ -780,7 +780,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/469742/item/krgoods_02_469742_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E469742-000/00",
      "rating": 4.8,
-     "reviews": 424
+     "reviews": 426
     },
     {
      "id": "E469740-000",
@@ -790,7 +790,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/469740/item/krgoods_11_469740_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E469740-000/00",
      "rating": 4.8,
-     "reviews": 331
+     "reviews": 336
     },
     {
      "id": "E469700-000",
@@ -799,18 +799,18 @@
      "price": 5900,
      "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/469700/item/goods_19_469700_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E469700-000/00",
-     "rating": 4.5,
-     "reviews": 32
+     "rating": 4.6,
+     "reviews": 33
     },
     {
      "id": "E465734-000",
      "name": "캐시미어크루넥스웨터",
      "gender": "WOMEN",
      "price": 99900,
-     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/465734/item/krgoods_03_465734_3x4.jpg",
+     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/465734/item/krgoods_31_465734_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E465734-000/00",
      "rating": 4.7,
-     "reviews": 299
+     "reviews": 304
     },
     {
      "id": "E464329-000",
@@ -860,7 +860,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/461013/item/goods_09_461013_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E461013-000/00",
      "rating": 4.8,
-     "reviews": 436
+     "reviews": 439
     },
     {
      "id": "E461003-000",
@@ -870,7 +870,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/461003/item/krgoods_08_461003_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E461003-000/00",
      "rating": 4.8,
-     "reviews": 512
+     "reviews": 518
     },
     {
      "id": "E460490-000",
@@ -890,17 +890,17 @@
      "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/458788/item/goods_09_458788_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E458788-000/00",
      "rating": 4.8,
-     "reviews": 151
+     "reviews": 152
     },
     {
      "id": "E450543-000",
      "name": "캐시미어크루넥스웨터",
      "gender": "UNISEX",
      "price": 99900,
-     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/450543/item/krgoods_09_450543_3x4.jpg",
+     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/450543/item/krgoods_66_450543_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E450543-000/00",
      "rating": 4.6,
-     "reviews": 246
+     "reviews": 249
     },
     {
      "id": "E450195-000",
@@ -910,13 +910,193 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/450195/item/krgoods_09_450195_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E450195-000/00",
      "rating": 4.7,
-     "reviews": 1089
+     "reviews": 1101
     }
    ],
    "count": 84
   }
  ],
  "discount": [
+  {
+   "id": "E494710-000",
+   "name": "GU웜립티셔츠(세트) by rokh",
+   "gender": "WOMEN",
+   "price": 12900,
+   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/494710/item/krgoods_03_494710_3x4.jpg",
+   "url": "https://www.uniqlo.com/kr/ko/products/E494710-000/00",
+   "rating": 5,
+   "reviews": 3,
+   "since": "2026/12/01",
+   "sinceTs": 1796058000
+  },
+  {
+   "id": "E491943-000",
+   "name": "GU웜포인텔크루넥T",
+   "gender": "WOMEN",
+   "price": 9900,
+   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491943/item/krgoods_11_491943_3x4.jpg",
+   "url": "https://www.uniqlo.com/kr/ko/products/E491943-000/00",
+   "rating": 4.8,
+   "reviews": 7,
+   "since": "2026/12/01",
+   "sinceTs": 1796058000
+  },
+  {
+   "id": "E491939-000",
+   "name": "GU턱와이드팬츠",
+   "gender": "WOMEN",
+   "price": 29900,
+   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491939/item/krgoods_18_491939_3x4.jpg",
+   "url": "https://www.uniqlo.com/kr/ko/products/E491939-000/00",
+   "rating": 5,
+   "reviews": 1,
+   "since": "2026/12/01",
+   "sinceTs": 1796058000
+  },
+  {
+   "id": "E491928-000",
+   "name": "GU패디드스탠드체크재킷",
+   "gender": "MEN",
+   "price": 39900,
+   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491928/item/krgoods_53_491928_3x4.jpg",
+   "url": "https://www.uniqlo.com/kr/ko/products/E491928-000/00",
+   "rating": 0,
+   "reviews": 0,
+   "since": "2026/12/01",
+   "sinceTs": 1796058000
+  },
+  {
+   "id": "E491911-000",
+   "name": "GU웜패디드스탠드재킷(컬러블록)",
+   "gender": "MEN",
+   "price": 39900,
+   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491911/item/krgoods_55_491911_3x4.jpg",
+   "url": "https://www.uniqlo.com/kr/ko/products/E491911-000/00",
+   "rating": 0,
+   "reviews": 0,
+   "since": "2026/12/01",
+   "sinceTs": 1796058000
+  },
+  {
+   "id": "E491883-000",
+   "name": "GU울트라스트레치볼륨솔부츠",
+   "gender": "WOMEN",
+   "price": 39900,
+   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491883/item/krgoods_38_491883_3x4.jpg",
+   "url": "https://www.uniqlo.com/kr/ko/products/E491883-000/00",
+   "rating": 4.2,
+   "reviews": 8,
+   "since": "2026/12/01",
+   "sinceTs": 1796058000
+  },
+  {
+   "id": "E491880-000",
+   "name": "GU스트라이프오버사이즈니트튜닉",
+   "gender": "WOMEN",
+   "price": 19900,
+   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491880/item/krgoods_08_491880_3x4.jpg",
+   "url": "https://www.uniqlo.com/kr/ko/products/E491880-000/00",
+   "rating": 4.6,
+   "reviews": 3,
+   "since": "2026/12/01",
+   "sinceTs": 1796058000
+  },
+  {
+   "id": "E491873-000",
+   "name": "GU시어체크T(긴팔)",
+   "gender": "WOMEN",
+   "price": 5000,
+   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491873/item/krgoods_15_491873_3x4.jpg",
+   "url": "https://www.uniqlo.com/kr/ko/products/E491873-000/00",
+   "rating": 4.9,
+   "reviews": 13,
+   "since": "2026/12/01",
+   "sinceTs": 1796058000
+  },
+  {
+   "id": "E491866-000",
+   "name": "GU오블리크토부츠",
+   "gender": "WOMEN",
+   "price": 39900,
+   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491866/item/krgoods_09_491866_3x4.jpg",
+   "url": "https://www.uniqlo.com/kr/ko/products/E491866-000/00",
+   "rating": 5,
+   "reviews": 1,
+   "since": "2026/12/01",
+   "sinceTs": 1796058000
+  },
+  {
+   "id": "E491861-000",
+   "name": "GU헤비웨이트스웨트3D배럴팬츠",
+   "gender": "WOMEN",
+   "price": 29900,
+   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491861/item/krgoods_64_491861_3x4.jpg",
+   "url": "https://www.uniqlo.com/kr/ko/products/E491861-000/00",
+   "rating": 3.7,
+   "reviews": 4,
+   "since": "2026/12/01",
+   "sinceTs": 1796058000
+  },
+  {
+   "id": "E491860-000",
+   "name": "GU개더발레슈즈",
+   "gender": "WOMEN",
+   "price": 19900,
+   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491860/item/krgoods_56_491860_3x4.jpg",
+   "url": "https://www.uniqlo.com/kr/ko/products/E491860-000/00",
+   "rating": 4.7,
+   "reviews": 68,
+   "since": "2026/12/01",
+   "sinceTs": 1796058000
+  },
+  {
+   "id": "E491854-000",
+   "name": "GU플러피콤비네이션재킷",
+   "gender": "WOMEN",
+   "price": 39900,
+   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491854/item/krgoods_31_491854_3x4.jpg",
+   "url": "https://www.uniqlo.com/kr/ko/products/E491854-000/00",
+   "rating": 0,
+   "reviews": 0,
+   "since": "2026/12/01",
+   "sinceTs": 1796058000
+  },
+  {
+   "id": "E491852-000",
+   "name": "GU페이크퍼재킷",
+   "gender": "WOMEN",
+   "price": 49900,
+   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491852/item/krgoods_40_491852_3x4.jpg",
+   "url": "https://www.uniqlo.com/kr/ko/products/E491852-000/00",
+   "rating": 0,
+   "reviews": 0,
+   "since": "2026/12/01",
+   "sinceTs": 1796058000
+  },
+  {
+   "id": "E491831-000",
+   "name": "GU웜패디드스탠드재킷",
+   "gender": "MEN",
+   "price": 39900,
+   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491831/item/krgoods_68_491831_3x4.jpg",
+   "url": "https://www.uniqlo.com/kr/ko/products/E491831-000/00",
+   "rating": 5,
+   "reviews": 1,
+   "since": "2026/12/01",
+   "sinceTs": 1796058000
+  },
+  {
+   "id": "E491830-000",
+   "name": "GU패디드모즈코트",
+   "gender": "MEN",
+   "price": 59900,
+   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491830/item/krgoods_69_491830_3x4.jpg",
+   "url": "https://www.uniqlo.com/kr/ko/products/E491830-000/00",
+   "rating": 4.6,
+   "reviews": 3,
+   "since": "2026/12/01",
+   "sinceTs": 1796058000
+  },
   {
    "id": "E492561-000",
    "name": "심리스다운재킷",
@@ -970,7 +1150,7 @@
    "name": "GU와이드스트레이트트랙팬츠",
    "gender": "MEN",
    "price": 12900,
-   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/492243/item/krgoods_69_492243_3x4.jpg",
+   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/492243/item/krgoods_09_492243_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E492243-000/00",
    "rating": 0,
    "reviews": 0,
@@ -1285,7 +1465,7 @@
    "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491815/item/krgoods_69_491815_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E491815-000/00",
    "rating": 4.8,
-   "reviews": 7,
+   "reviews": 8,
    "since": "2026/11/24",
    "sinceTs": 1795453200
   },
@@ -1344,8 +1524,8 @@
    "price": 29900,
    "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491807/item/krgoods_64_491807_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E491807-000/00",
-   "rating": 4.5,
-   "reviews": 22,
+   "rating": 4.4,
+   "reviews": 23,
    "since": "2026/11/24",
    "sinceTs": 1795453200
   },
@@ -1354,10 +1534,10 @@
    "name": "웜보아스웨트팬츠",
    "gender": "WOMEN",
    "price": 29900,
-   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491779/item/krgoods_03_491779_3x4.jpg",
+   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491779/item/krgoods_09_491779_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E491779-000/00",
    "rating": 4.7,
-   "reviews": 13,
+   "reviews": 14,
    "since": "2026/11/24",
    "sinceTs": 1795453200
   },
@@ -1428,8 +1608,8 @@
    "price": 79900,
    "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491292/item/krgoods_57_491292_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E491292-000/00",
-   "rating": 4.8,
-   "reviews": 38,
+   "rating": 4.9,
+   "reviews": 40,
    "since": "2026/11/24",
    "sinceTs": 1795453200
   },
@@ -1453,187 +1633,7 @@
    "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491116/item/krgoods_62_491116_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E491116-000/01",
    "rating": 4.8,
-   "reviews": 30,
-   "since": "2026/11/24",
-   "sinceTs": 1795453200
-  },
-  {
-   "id": "E491087-000",
-   "name": "턱배럴레그팬츠",
-   "gender": "WOMEN",
-   "price": 12900,
-   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491087/item/krgoods_09_491087_3x4.jpg",
-   "url": "https://www.uniqlo.com/kr/ko/products/E491087-000/00",
-   "rating": 4.8,
-   "reviews": 73,
-   "since": "2026/11/24",
-   "sinceTs": 1795453200
-  },
-  {
-   "id": "E489508-000",
-   "name": "플란넬박시셔츠(체크)C",
-   "gender": "UNISEX",
-   "price": 29900,
-   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/489508/item/krgoods_16_489508_3x4.jpg",
-   "url": "https://www.uniqlo.com/kr/ko/products/E489508-000/00",
-   "rating": 3.8,
-   "reviews": 9,
-   "since": "2026/11/24",
-   "sinceTs": 1795453200
-  },
-  {
-   "id": "E489508-000",
-   "name": "플란넬박시셔츠(체크)C",
-   "gender": "UNISEX",
-   "price": 19900,
-   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/489508/item/krgoods_64_489508_3x4.jpg",
-   "url": "https://www.uniqlo.com/kr/ko/products/E489508-000/01",
-   "rating": 3.8,
-   "reviews": 9,
-   "since": "2026/11/24",
-   "sinceTs": 1795453200
-  },
-  {
-   "id": "E489487-000",
-   "name": "보아후리스블루종(프린트)",
-   "gender": "UNISEX",
-   "price": 49900,
-   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/489487/item/krgoods_16_489487_3x4.jpg",
-   "url": "https://www.uniqlo.com/kr/ko/products/E489487-000/00",
-   "rating": 5,
-   "reviews": 6,
-   "since": "2026/11/24",
-   "sinceTs": 1795453200
-  },
-  {
-   "id": "E489429-000",
-   "name": "심리스다운파카(패턴)",
-   "gender": "WOMEN",
-   "price": 149000,
-   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/489429/item/krgoods_57_489429_3x4.jpg",
-   "url": "https://www.uniqlo.com/kr/ko/products/E489429-000/00",
-   "rating": 5,
-   "reviews": 1,
-   "since": "2026/11/24",
-   "sinceTs": 1795453200
-  },
-  {
-   "id": "E489407-000",
-   "name": "플란넬박시셔츠(체크)B",
-   "gender": "UNISEX",
-   "price": 19900,
-   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/489407/item/krgoods_32_489407_3x4.jpg",
-   "url": "https://www.uniqlo.com/kr/ko/products/E489407-000/00",
-   "rating": 5,
-   "reviews": 1,
-   "since": "2026/11/24",
-   "sinceTs": 1795453200
-  },
-  {
-   "id": "E489406-000",
-   "name": "플란넬박시셔츠(체크)A",
-   "gender": "UNISEX",
-   "price": 29900,
-   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/489406/item/krgoods_62_489406_3x4.jpg",
-   "url": "https://www.uniqlo.com/kr/ko/products/E489406-000/00",
-   "rating": 5,
-   "reviews": 11,
-   "since": "2026/11/24",
-   "sinceTs": 1795453200
-  },
-  {
-   "id": "E489190-000",
-   "name": "턱큐롯",
-   "gender": "WOMEN",
-   "price": 19900,
-   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/489190/item/krgoods_09_489190_3x4.jpg",
-   "url": "https://www.uniqlo.com/kr/ko/products/E489190-000/00",
-   "rating": 4.9,
-   "reviews": 59,
-   "since": "2026/11/24",
-   "sinceTs": 1795453200
-  },
-  {
-   "id": "E489045-000",
-   "name": "코튼와이어리스브라(트라이앵글)",
-   "gender": "WOMEN",
-   "price": 19900,
-   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/489045/item/krgoods_00_489045_3x4.jpg",
-   "url": "https://www.uniqlo.com/kr/ko/products/E489045-000/00",
-   "rating": 4.5,
-   "reviews": 15,
-   "since": "2026/11/24",
-   "sinceTs": 1795453200
-  },
-  {
-   "id": "E488774-000",
-   "name": "윈드블럭후리스재킷",
-   "gender": "UNISEX",
-   "price": 59900,
-   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488774/item/krgoods_26_488774_3x4.jpg",
-   "url": "https://www.uniqlo.com/kr/ko/products/E488774-000/00",
-   "rating": 5,
-   "reviews": 16,
-   "since": "2026/11/24",
-   "sinceTs": 1795453200
-  },
-  {
-   "id": "E488760-000",
-   "name": "램스울V넥가디건",
-   "gender": "UNISEX",
-   "price": 39900,
-   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488760/item/krgoods_09_488760_3x4.jpg",
-   "url": "https://www.uniqlo.com/kr/ko/products/E488760-000/00",
-   "rating": 4.9,
-   "reviews": 47,
-   "since": "2026/11/24",
-   "sinceTs": 1795453200
-  },
-  {
-   "id": "E488747-000",
-   "name": "보아후리스블루종",
-   "gender": "UNISEX",
-   "price": 49900,
-   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488747/item/krgoods_32_488747_3x4.jpg",
-   "url": "https://www.uniqlo.com/kr/ko/products/E488747-000/00",
-   "rating": 5,
-   "reviews": 5,
-   "since": "2026/11/24",
-   "sinceTs": 1795453200
-  },
-  {
-   "id": "E488559-000",
-   "name": "플란넬박시셔츠",
-   "gender": "UNISEX",
-   "price": 29900,
-   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488559/item/krgoods_56_488559_3x4.jpg",
-   "url": "https://www.uniqlo.com/kr/ko/products/E488559-000/00",
-   "rating": 5,
-   "reviews": 2,
-   "since": "2026/11/24",
-   "sinceTs": 1795453200
-  },
-  {
-   "id": "E488459-000",
-   "name": "후드롱코트(오버사이즈핏)",
-   "gender": "UNISEX",
-   "price": 59900,
-   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488459/item/krgoods_08_488459_3x4.jpg",
-   "url": "https://www.uniqlo.com/kr/ko/products/E488459-000/00",
-   "rating": 4.7,
-   "reviews": 12,
-   "since": "2026/11/24",
-   "sinceTs": 1795453200
-  },
-  {
-   "id": "E488441-000",
-   "name": "울캐시미어스톨",
-   "gender": "UNISEX",
-   "price": 49900,
-   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488441/item/krgoods_69_488441_3x4.jpg",
-   "url": "https://www.uniqlo.com/kr/ko/products/E488441-000/00",
-   "rating": 4.6,
-   "reviews": 6,
+   "reviews": 31,
    "since": "2026/11/24",
    "sinceTs": 1795453200
   }
@@ -1648,7 +1648,7 @@
    "end": 1796317200,
    "firstSeen": "2026-11-27T07:16:10+09:00",
    "maxCount": 84,
-   "lastSeen": "2026-12-01T00:15:38+09:00"
+   "lastSeen": "2026-12-01T15:45:23+09:00"
   },
   {
    "key": "limitedOffer:1795107600:1795712400",
