@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-09T01:35:34+09:00",
+ "updatedAt": "2026-12-09T11:31:32+09:00",
  "bigSaleThreshold": 80,
  "status": {
   "limitedOfferCount": 62,
-  "discountCount": 330,
+  "discountCount": 336,
   "bigSale": false
  },
  "flagCounts": [
@@ -20,12 +20,12 @@
   {
    "code": "discount",
    "name": "가격인하",
-   "count": 330
+   "count": 336
   },
   {
    "code": "colorSizeLimitedPrice",
    "name": "옵션할인",
-   "count": 38
+   "count": 43
   },
   {
    "code": "salesStart",
@@ -50,17 +50,17 @@
   {
    "code": "limitedStore",
    "name": "일부매장제품",
-   "count": 388
+   "count": 387
   },
   {
    "code": "extraLargeStoreOnly",
    "name": "리사이클 소재",
-   "count": 208
+   "count": 214
   },
   {
    "code": "unisex",
    "name": "UNISEX",
-   "count": 286
+   "count": 281
   }
  ],
  "periods": [
@@ -120,7 +120,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/489383/item/krgoods_03_489383_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E489383-000/00",
      "rating": 4.8,
-     "reviews": 16
+     "reviews": 17
     },
     {
      "id": "E488817-000",
@@ -310,7 +310,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486665/item/krgoods_01_486665_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E486665-000/00",
      "rating": 4.9,
-     "reviews": 15
+     "reviews": 16
     },
     {
      "id": "E486658-000",
@@ -340,7 +340,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486471/item/krgoods_34_486471_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E486471-000/00",
      "rating": 4.7,
-     "reviews": 63
+     "reviews": 61
     },
     {
      "id": "E486468-000",
@@ -510,7 +510,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/482766/item/krgoods_01_482766_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E482766-000/00",
      "rating": 4.8,
-     "reviews": 409
+     "reviews": 411
     },
     {
      "id": "E481442-000",
@@ -560,7 +560,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/479450/item/krgoods_08_479450_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E479450-000/00",
      "rating": 4.8,
-     "reviews": 344
+     "reviews": 343
     },
     {
      "id": "E479134-000",
@@ -640,14 +640,14 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/475344/item/krgoods_30_475344_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E475344-000/00",
      "rating": 4.8,
-     "reviews": 4422
+     "reviews": 4421
     },
     {
      "id": "E471808-000",
      "name": "스웨트오버사이즈풀파카",
      "gender": "UNISEX",
      "price": 39900,
-     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/471808/item/krgoods_69_471808_3x4.jpg",
+     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/471808/item/krgoods_08_471808_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E471808-000/00",
      "rating": 4.8,
      "reviews": 422
@@ -690,7 +690,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/449753/item/krgoods_01_449753_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E449753-000/00",
      "rating": 4.7,
-     "reviews": 882
+     "reviews": 884
     }
    ],
    "count": 62
@@ -717,7 +717,7 @@
    "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488794/item/krgoods_38_488794_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E488794-000/00",
    "rating": 4.9,
-   "reviews": 23,
+   "reviews": 24,
    "since": "2026/12/04",
    "sinceTs": 1796317200
   },
@@ -765,7 +765,7 @@
    "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/487594/item/krgoods_09_487594_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E487594-000/00",
    "rating": 4.8,
-   "reviews": 106,
+   "reviews": 107,
    "since": "2026/12/03",
    "sinceTs": 1796230800
   },
@@ -786,7 +786,7 @@
    "name": "윈드블럭후리스풀집파카",
    "gender": "MEN",
    "price": 59900,
-   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486116/item/krgoods_04_486116_3x4.jpg",
+   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486116/item/krgoods_57_486116_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E486116-000/00",
    "rating": 4.7,
    "reviews": 28,
@@ -1110,7 +1110,7 @@
    "name": "GU브로드클로스파자마(긴팔)",
    "gender": "MEN",
    "price": 19900,
-   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491919/item/krgoods_69_491919_3x4.jpg",
+   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491919/item/krgoods_73_491919_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E491919-000/00",
    "rating": 4.2,
    "reviews": 5,
@@ -1362,7 +1362,7 @@
    "name": "GU코지멜톤발마칸코트",
    "gender": "MEN",
    "price": 79900,
-   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491809/item/krgoods_38_491809_3x4.jpg",
+   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491809/item/krgoods_07_491809_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E491809-000/00",
    "rating": 4.7,
    "reviews": 4,
@@ -1428,7 +1428,7 @@
    "end": 1796922000,
    "firstSeen": "2026-12-04T14:52:14+09:00",
    "maxCount": 62,
-   "lastSeen": "2026-12-09T01:35:34+09:00"
+   "lastSeen": "2026-12-09T11:31:32+09:00"
   },
   {
    "key": "limitedOffer:1795712400:1796317200",
