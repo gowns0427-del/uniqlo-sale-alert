@@ -1,16 +1,16 @@
 {
- "updatedAt": "2026-12-16T01:43:01+09:00",
+ "updatedAt": "2026-12-16T16:59:52+09:00",
  "bigSaleThreshold": 80,
  "status": {
   "limitedOfferCount": 31,
-  "discountCount": 444,
+  "discountCount": 469,
   "bigSale": false
  },
  "flagCounts": [
   {
    "code": "multibuy",
    "name": "세트할인",
-   "count": 109
+   "count": 110
   },
   {
    "code": "limitedOffer",
@@ -20,12 +20,12 @@
   {
    "code": "discount",
    "name": "가격인하",
-   "count": 444
+   "count": 469
   },
   {
    "code": "colorSizeLimitedPrice",
    "name": "옵션할인",
-   "count": 68
+   "count": 69
   },
   {
    "code": "salesStart",
@@ -45,22 +45,22 @@
   {
    "code": "onlineOnly",
    "name": "온라인단독",
-   "count": 163
+   "count": 171
   },
   {
    "code": "limitedStore",
    "name": "일부매장제품",
-   "count": 443
+   "count": 447
   },
   {
    "code": "extraLargeStoreOnly",
    "name": "리사이클 소재",
-   "count": 216
+   "count": 219
   },
   {
    "code": "unisex",
    "name": "UNISEX",
-   "count": 289
+   "count": 295
   }
  ],
  "periods": [
@@ -100,17 +100,17 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488743/item/krgoods_69_488743_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E488743-000/00",
      "rating": 4.9,
-     "reviews": 256
+     "reviews": 257
     },
     {
      "id": "E488302-000",
      "name": "보아후리스릴랙스가디건",
      "gender": "WOMEN",
      "price": 39900,
-     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488302/item/krgoods_58_488302_3x4.jpg",
+     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488302/item/krgoods_38_488302_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E488302-000/00",
      "rating": 4.8,
-     "reviews": 137
+     "reviews": 139
     },
     {
      "id": "E487929-000",
@@ -120,7 +120,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/487929/item/krgoods_58_487929_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E487929-000/00",
      "rating": 4.8,
-     "reviews": 268
+     "reviews": 271
     },
     {
      "id": "E487263-000",
@@ -210,7 +210,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/480966/item/krgoods_08_480966_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E480966-000/00",
      "rating": 4.8,
-     "reviews": 146
+     "reviews": 147
     },
     {
      "id": "E479538-000",
@@ -240,7 +240,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/479000/item/krgoods_31_479000_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E479000-000/00",
      "rating": 4.8,
-     "reviews": 2063
+     "reviews": 2064
     },
     {
      "id": "E478965-000",
@@ -280,7 +280,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/478127/item/krgoods_09_478127_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E478127-000/00",
      "rating": 4.9,
-     "reviews": 313
+     "reviews": 314
     },
     {
      "id": "E473715-000",
@@ -330,7 +330,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/469871/item/krgoods_38_469871_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E469871-000/00",
      "rating": 4.8,
-     "reviews": 538
+     "reviews": 537
     },
     {
      "id": "E469836-000",
@@ -340,7 +340,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/469836/item/goods_09_469836_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E469836-000/00",
      "rating": 4.8,
-     "reviews": 578
+     "reviews": 579
     },
     {
      "id": "E469742-000",
@@ -387,18 +387,6 @@
   }
  ],
  "discount": [
-  {
-   "id": "E488106-000",
-   "name": "스포츠하프삭스B",
-   "gender": "MEN",
-   "price": 2900,
-   "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488106/item/goods_68_488106_3x4.jpg",
-   "url": "https://www.uniqlo.com/kr/ko/products/E488106-000/01",
-   "rating": 4.7,
-   "reviews": 4,
-   "since": "2026/12/15",
-   "sinceTs": 1797271001
-  },
   {
    "id": "E487050-000",
    "name": "코튼저지쇼츠(미들웨이스트)원포인트",
@@ -516,18 +504,6 @@
    "url": "https://www.uniqlo.com/kr/ko/products/E485005-000/00",
    "rating": 0,
    "reviews": 0,
-   "since": "2026/12/15",
-   "sinceTs": 1797270966
-  },
-  {
-   "id": "E479546-000",
-   "name": "스포츠하프삭스",
-   "gender": "MEN",
-   "price": 2900,
-   "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/479546/item/goods_01_479546_3x4.jpg",
-   "url": "https://www.uniqlo.com/kr/ko/products/E479546-000/00",
-   "rating": 4.4,
-   "reviews": 22,
    "since": "2026/12/15",
    "sinceTs": 1797270966
   },
@@ -839,7 +815,7 @@
    "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/492130/item/krgoods_10_492130_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E492130-000/00",
    "rating": 4.9,
-   "reviews": 18,
+   "reviews": 20,
    "since": "2026/12/15",
    "sinceTs": 1797267600
   },
@@ -874,8 +850,8 @@
    "price": 7900,
    "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491943/item/krgoods_11_491943_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E491943-000/00",
-   "rating": 4.6,
-   "reviews": 13,
+   "rating": 4.7,
+   "reviews": 14,
    "since": "2026/12/15",
    "sinceTs": 1797267600
   },
@@ -920,7 +896,7 @@
    "name": "GU퍼피터치니트폴로가디건",
    "gender": "WOMEN",
    "price": 19900,
-   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491869/item/krgoods_30_491869_3x4.jpg",
+   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491869/item/krgoods_42_491869_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E491869-000/00",
    "rating": 5,
    "reviews": 7,
@@ -994,8 +970,8 @@
    "price": 29900,
    "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491606/item/krgoods_01_491606_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E491606-000/00",
-   "rating": 4.4,
-   "reviews": 7,
+   "rating": 5,
+   "reviews": 6,
    "since": "2026/12/15",
    "sinceTs": 1797267600
   },
@@ -1060,18 +1036,6 @@
    "sinceTs": 1797267600
   },
   {
-   "id": "E491358-000",
-   "name": "KAWS UNIVERSE참A",
-   "gender": "UNISEX",
-   "price": 9900,
-   "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/491358/item/goods_50_491358_3x4.jpg",
-   "url": "https://www.uniqlo.com/kr/ko/products/E491358-000/00",
-   "rating": 4.6,
-   "reviews": 3,
-   "since": "2026/12/15",
-   "sinceTs": 1797267600
-  },
-  {
    "id": "E491292-000",
    "name": "MA-1블루종",
    "gender": "UNISEX",
@@ -1106,6 +1070,42 @@
    "reviews": 34,
    "since": "2026/12/15",
    "sinceTs": 1797267600
+  },
+  {
+   "id": "E491104-000",
+   "name": "하이라이즈와이드진",
+   "gender": "WOMEN",
+   "price": 29900,
+   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491104/item/krgoods_69_491104_3x4.jpg",
+   "url": "https://www.uniqlo.com/kr/ko/products/E491104-000/00",
+   "rating": 4.8,
+   "reviews": 74,
+   "since": "2026/12/15",
+   "sinceTs": 1797267600
+  },
+  {
+   "id": "E490471-000",
+   "name": "KIDS코듀로이배럴팬츠",
+   "gender": "KIDS",
+   "price": 29900,
+   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/490471/item/krgoods_32_490471_3x4.jpg",
+   "url": "https://www.uniqlo.com/kr/ko/products/E490471-000/00",
+   "rating": 4.6,
+   "reviews": 16,
+   "since": "2026/12/15",
+   "sinceTs": 1797267600
+  },
+  {
+   "id": "E490470-000",
+   "name": "KIDS패디드블루종",
+   "gender": "KIDS",
+   "price": 49900,
+   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/490470/item/krgoods_31_490470_3x4.jpg",
+   "url": "https://www.uniqlo.com/kr/ko/products/E490470-000/00",
+   "rating": 4.9,
+   "reviews": 13,
+   "since": "2026/12/15",
+   "sinceTs": 1797267600
   }
  ],
  "history": [
@@ -1118,7 +1118,7 @@
    "end": 1797526800,
    "firstSeen": "2026-12-11T09:00:02+09:00",
    "maxCount": 31,
-   "lastSeen": "2026-12-16T01:43:01+09:00"
+   "lastSeen": "2026-12-16T16:59:52+09:00"
   },
   {
    "key": "limitedOffer:1796317200:1796922000",
