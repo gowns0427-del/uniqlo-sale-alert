@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-21T07:18:21+09:00",
+ "updatedAt": "2026-12-21T10:59:06+09:00",
  "bigSaleThreshold": 80,
  "status": {
   "limitedOfferCount": 28,
-  "discountCount": 416,
+  "discountCount": 419,
   "bigSale": false
  },
  "flagCounts": [
@@ -20,17 +20,17 @@
   {
    "code": "discount",
    "name": "가격인하",
-   "count": 416
+   "count": 419
   },
   {
    "code": "colorSizeLimitedPrice",
    "name": "옵션할인",
-   "count": 57
+   "count": 58
   },
   {
    "code": "salesStart",
    "name": "NEW",
-   "count": 183
+   "count": 189
   },
   {
    "code": "newSKU",
@@ -40,7 +40,7 @@
   {
    "code": "comingSoon",
    "name": "판매예정",
-   "count": 271
+   "count": 273
   },
   {
    "code": "onlineOnly",
@@ -50,17 +50,17 @@
   {
    "code": "limitedStore",
    "name": "일부매장제품",
-   "count": 440
+   "count": 441
   },
   {
    "code": "extraLargeStoreOnly",
    "name": "리사이클 소재",
-   "count": 207
+   "count": 206
   },
   {
    "code": "unisex",
    "name": "UNISEX",
-   "count": 286
+   "count": 287
   }
  ],
  "periods": [
@@ -137,7 +137,7 @@
      "name": "메리노터틀넥스웨터",
      "gender": "UNISEX",
      "price": 39900,
-     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486066/item/krgoods_05_486066_3x4.jpg",
+     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486066/item/krgoods_09_486066_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E486066-000/00",
      "rating": 4.6,
      "reviews": 31
@@ -373,7 +373,7 @@
    "name": "캐시미어크루넥스웨터",
    "gender": "WOMEN",
    "price": 99900,
-   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/465734/item/krgoods_03_465734_3x4.jpg",
+   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/465734/item/krgoods_39_465734_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E465734-000/00",
    "rating": 4.7,
    "reviews": 338,
@@ -397,7 +397,7 @@
    "name": "캐시미어크루넥스웨터",
    "gender": "UNISEX",
    "price": 99900,
-   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/450543/item/krgoods_66_450543_3x4.jpg",
+   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/450543/item/krgoods_76_450543_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E450543-000/00",
    "rating": 4.6,
    "reviews": 283,
@@ -1099,7 +1099,7 @@
    "end": 1798131600,
    "firstSeen": "2026-12-18T04:41:39+09:00",
    "maxCount": 12,
-   "lastSeen": "2026-12-21T07:18:21+09:00"
+   "lastSeen": "2026-12-21T10:59:06+09:00"
   },
   {
    "key": "limitedOffer:1797526800:1798736400",
@@ -1110,7 +1110,7 @@
    "end": 1798736400,
    "firstSeen": "2026-12-18T04:41:39+09:00",
    "maxCount": 16,
-   "lastSeen": "2026-12-21T07:18:21+09:00"
+   "lastSeen": "2026-12-21T10:59:06+09:00"
   },
   {
    "key": "limitedOffer:1796922000:1797526800",
