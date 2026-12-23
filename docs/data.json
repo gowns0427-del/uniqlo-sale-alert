@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-23T06:54:29+09:00",
+ "updatedAt": "2026-12-23T11:13:12+09:00",
  "bigSaleThreshold": 80,
  "status": {
   "limitedOfferCount": 28,
-  "discountCount": 512,
+  "discountCount": 523,
   "bigSale": false
  },
  "flagCounts": [
@@ -20,12 +20,12 @@
   {
    "code": "discount",
    "name": "가격인하",
-   "count": 512
+   "count": 523
   },
   {
    "code": "colorSizeLimitedPrice",
    "name": "옵션할인",
-   "count": 75
+   "count": 76
   },
   {
    "code": "salesStart",
@@ -45,12 +45,12 @@
   {
    "code": "onlineOnly",
    "name": "온라인단독",
-   "count": 164
+   "count": 165
   },
   {
    "code": "limitedStore",
    "name": "일부매장제품",
-   "count": 441
+   "count": 444
   },
   {
    "code": "extraLargeStoreOnly",
@@ -60,7 +60,7 @@
   {
    "code": "unisex",
    "name": "UNISEX",
-   "count": 284
+   "count": 287
   }
  ],
  "periods": [
@@ -100,7 +100,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488858/item/goods_56_488858_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E488858-000/00",
      "rating": 4.4,
-     "reviews": 29
+     "reviews": 30
     },
     {
      "id": "E487214-000",
@@ -140,7 +140,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486066/item/krgoods_09_486066_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E486066-000/00",
      "rating": 4.6,
-     "reviews": 32
+     "reviews": 33
     },
     {
      "id": "E478444-000",
@@ -170,7 +170,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/475344/item/krgoods_74_475344_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E475344-000/00",
      "rating": 4.8,
-     "reviews": 4465
+     "reviews": 4463
     },
     {
      "id": "E465751-000",
@@ -221,7 +221,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/487201/item/goods_09_487201_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E487201-000/00",
      "rating": 4.9,
-     "reviews": 127
+     "reviews": 123
     },
     {
      "id": "E487175-000",
@@ -261,7 +261,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/481441/item/krgoods_34_481441_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E481441-000/00",
      "rating": 4.9,
-     "reviews": 436
+     "reviews": 437
     },
     {
      "id": "E480342-000",
@@ -321,7 +321,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/471601/item/krgoods_31_471601_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E471601-000/00",
      "rating": 4.8,
-     "reviews": 1909
+     "reviews": 1910
     },
     {
      "id": "E469956-000",
@@ -331,7 +331,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/469956/item/krgoods_30_469956_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E469956-000/00",
      "rating": 4.7,
-     "reviews": 401
+     "reviews": 400
     },
     {
      "id": "E469765-000",
@@ -741,6 +741,18 @@
    "sinceTs": 1797872400
   },
   {
+   "id": "E488187-000",
+   "name": "램스울크루넥스웨터",
+   "gender": "WOMEN",
+   "price": 29900,
+   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488187/item/krgoods_15_488187_3x4.jpg",
+   "url": "https://www.uniqlo.com/kr/ko/products/E488187-000/00",
+   "rating": 4.5,
+   "reviews": 13,
+   "since": "2026/12/22",
+   "sinceTs": 1797872400
+  },
+  {
    "id": "E488181-000",
    "name": "니트재킷",
    "gender": "UNISEX",
@@ -889,7 +901,7 @@
    "name": "웜이지팬츠(다리길이70cm·짧은기장)",
    "gender": "MEN",
    "price": 49900,
-   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/487263/item/krgoods_33_487263_3x4.jpg",
+   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/487263/item/krgoods_09_487263_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E487263-000/00",
    "rating": 4.8,
    "reviews": 36,
@@ -928,7 +940,7 @@
    "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/487185/item/krgoods_30_487185_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E487185-000/00",
    "rating": 4.8,
-   "reviews": 199,
+   "reviews": 200,
    "since": "2026/12/22",
    "sinceTs": 1797872400
   },
@@ -1075,18 +1087,6 @@
    "reviews": 33,
    "since": "2026/12/22",
    "sinceTs": 1797872400
-  },
-  {
-   "id": "E486604-000",
-   "name": "플란넬셔츠(타탄체크)E",
-   "gender": "MEN",
-   "price": 29900,
-   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486604/item/krgoods_09_486604_3x4.jpg",
-   "url": "https://www.uniqlo.com/kr/ko/products/E486604-000/00",
-   "rating": 4.8,
-   "reviews": 6,
-   "since": "2026/12/22",
-   "sinceTs": 1797872400
   }
  ],
  "history": [
@@ -1099,7 +1099,7 @@
    "end": 1798131600,
    "firstSeen": "2026-12-18T04:41:39+09:00",
    "maxCount": 12,
-   "lastSeen": "2026-12-23T06:54:29+09:00"
+   "lastSeen": "2026-12-23T11:13:12+09:00"
   },
   {
    "key": "limitedOffer:1797526800:1798736400",
@@ -1110,7 +1110,7 @@
    "end": 1798736400,
    "firstSeen": "2026-12-18T04:41:39+09:00",
    "maxCount": 16,
-   "lastSeen": "2026-12-23T06:54:29+09:00"
+   "lastSeen": "2026-12-23T11:13:12+09:00"
   },
   {
    "key": "limitedOffer:1796922000:1797526800",
