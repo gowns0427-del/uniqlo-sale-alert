@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-29T03:55:45+09:00",
+ "updatedAt": "2026-12-29T11:20:32+09:00",
  "bigSaleThreshold": 80,
  "status": {
   "limitedOfferCount": 41,
-  "discountCount": 508,
+  "discountCount": 501,
   "bigSale": false
  },
  "flagCounts": [
@@ -20,12 +20,12 @@
   {
    "code": "discount",
    "name": "가격인하",
-   "count": 508
+   "count": 501
   },
   {
    "code": "colorSizeLimitedPrice",
    "name": "옵션할인",
-   "count": 88
+   "count": 87
   },
   {
    "code": "salesStart",
@@ -45,22 +45,22 @@
   {
    "code": "onlineOnly",
    "name": "온라인단독",
-   "count": 158
+   "count": 157
   },
   {
    "code": "limitedStore",
    "name": "일부매장제품",
-   "count": 462
+   "count": 460
   },
   {
    "code": "extraLargeStoreOnly",
    "name": "리사이클 소재",
-   "count": 211
+   "count": 210
   },
   {
    "code": "unisex",
    "name": "UNISEX",
-   "count": 278
+   "count": 272
   }
  ],
  "periods": [
@@ -190,7 +190,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/471601/item/krgoods_31_471601_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E471601-000/00",
      "rating": 4.8,
-     "reviews": 2052
+     "reviews": 2054
     },
     {
      "id": "E469956-000",
@@ -220,7 +220,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/450195/item/krgoods_09_450195_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E450195-000/00",
      "rating": 4.7,
-     "reviews": 1278
+     "reviews": 1276
     },
     {
      "id": "E449753-000",
@@ -230,7 +230,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/449753/item/krgoods_01_449753_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E449753-000/00",
      "rating": 4.7,
-     "reviews": 953
+     "reviews": 947
     }
    ],
    "count": 16
@@ -298,7 +298,7 @@
      "name": "배기배럴레그진(다리길이80cm·긴기장)",
      "gender": "UNISEX",
      "price": 49900,
-     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/484807/item/krgoods_12_484807_3x4.jpg",
+     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/484807/item/krgoods_37_484807_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E484807-000/00",
      "rating": 4.7,
      "reviews": 111
@@ -308,10 +308,10 @@
      "name": "배기배럴레그진(다리길이75cm)",
      "gender": "WOMEN",
      "price": 49900,
-     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/479000/item/krgoods_60_479000_3x4.jpg",
+     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/479000/item/krgoods_67_479000_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E479000-000/00",
      "rating": 4.8,
-     "reviews": 2089
+     "reviews": 2090
     },
     {
      "id": "E478123-000",
@@ -331,7 +331,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/469836/item/goods_09_469836_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E469836-000/00",
      "rating": 4.8,
-     "reviews": 633
+     "reviews": 625
     },
     {
      "id": "E469742-000",
@@ -341,7 +341,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/469742/item/krgoods_00_469742_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E469742-000/00",
      "rating": 4.8,
-     "reviews": 514
+     "reviews": 516
     },
     {
      "id": "E469740-000",
@@ -351,7 +351,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/469740/item/krgoods_12_469740_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E469740-000/00",
      "rating": 4.8,
-     "reviews": 420
+     "reviews": 421
     },
     {
      "id": "E461013-000",
@@ -361,7 +361,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/461013/item/goods_09_461013_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E461013-000/00",
      "rating": 4.9,
-     "reviews": 500
+     "reviews": 498
     },
     {
      "id": "E461003-000",
@@ -371,7 +371,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/461003/item/krgoods_08_461003_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E461003-000/00",
      "rating": 4.8,
-     "reviews": 607
+     "reviews": 600
     },
     {
      "id": "E458788-000",
@@ -431,13 +431,13 @@
      "price": 99900,
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486176/item/krgoods_05_486176_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E486176-000/00",
-     "rating": 4.8,
-     "reviews": 62
+     "rating": 4.7,
+     "reviews": 64
     },
     {
      "id": "E481224-000",
      "name": "플란넬셔츠(옴브레체크)A",
-     "gender": "UNISEX",
+     "gender": "MEN",
      "price": 29900,
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/481224/item/krgoods_01_481224_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E481224-000/00",
@@ -472,7 +472,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/470118/item/goods_01_470118_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E470118-000/00",
      "rating": 4.8,
-     "reviews": 676
+     "reviews": 677
     },
     {
      "id": "E469871-000",
@@ -482,7 +482,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/469871/item/krgoods_38_469871_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E469871-000/00",
      "rating": 4.8,
-     "reviews": 567
+     "reviews": 565
     },
     {
      "id": "E469411-000",
@@ -552,8 +552,8 @@
    "price": 12900,
    "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/492577/item/krgoods_09_492577_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E492577-000/00",
-   "rating": 4.6,
-   "reviews": 11,
+   "rating": 4.7,
+   "reviews": 10,
    "since": "2026/12/29",
    "sinceTs": 1798477200
   },
@@ -661,7 +661,7 @@
    "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/491991/item/goods_60_491991_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E491991-000/00",
    "rating": 4.8,
-   "reviews": 73,
+   "reviews": 74,
    "since": "2026/12/29",
    "sinceTs": 1798477200
   },
@@ -1240,7 +1240,7 @@
    "end": 1798736400,
    "firstSeen": "2026-12-25T03:40:42+09:00",
    "maxCount": 14,
-   "lastSeen": "2026-12-29T03:55:45+09:00"
+   "lastSeen": "2026-12-29T11:20:32+09:00"
   },
   {
    "key": "limitedOffer:1798131600:1799341200",
@@ -1251,7 +1251,7 @@
    "end": 1799341200,
    "firstSeen": "2026-12-25T03:40:42+09:00",
    "maxCount": 11,
-   "lastSeen": "2026-12-29T03:55:45+09:00"
+   "lastSeen": "2026-12-29T11:20:32+09:00"
   },
   {
    "key": "limitedOffer:1797526800:1798131600",
@@ -1273,7 +1273,7 @@
    "end": 1798736400,
    "firstSeen": "2026-12-18T04:41:39+09:00",
    "maxCount": 16,
-   "lastSeen": "2026-12-29T03:55:45+09:00"
+   "lastSeen": "2026-12-29T11:20:32+09:00"
   },
   {
    "key": "limitedOffer:1796922000:1797526800",
