@@ -1,31 +1,31 @@
 {
- "updatedAt": "2026-12-31T19:39:27+09:00",
+ "updatedAt": "2027-01-01T03:38:57+09:00",
  "bigSaleThreshold": 80,
  "status": {
-  "limitedOfferCount": 42,
-  "discountCount": 519,
+  "limitedOfferCount": 43,
+  "discountCount": 485,
   "bigSale": false
  },
  "flagCounts": [
   {
    "code": "multibuy",
    "name": "세트할인",
-   "count": 111
+   "count": 110
   },
   {
    "code": "limitedOffer",
    "name": "기간한정가격",
-   "count": 42
+   "count": 43
   },
   {
    "code": "discount",
    "name": "가격인하",
-   "count": 519
+   "count": 485
   },
   {
    "code": "colorSizeLimitedPrice",
    "name": "옵션할인",
-   "count": 88
+   "count": 82
   },
   {
    "code": "salesStart",
@@ -45,356 +45,355 @@
   {
    "code": "onlineOnly",
    "name": "온라인단독",
-   "count": 163
+   "count": 158
   },
   {
    "code": "limitedStore",
    "name": "일부매장제품",
-   "count": 466
+   "count": 460
   },
   {
    "code": "extraLargeStoreOnly",
    "name": "리사이클 소재",
-   "count": 214
+   "count": 206
   },
   {
    "code": "unisex",
    "name": "UNISEX",
-   "count": 283
+   "count": 274
   }
  ],
  "periods": [
   {
-   "key": "limitedOffer:1797526800:1798736400",
+   "key": "limitedOffer:1798736400:1799341200",
    "label": "기간한정가격",
-   "startDate": "2026/12/18",
-   "endDate": "2026/12/31",
-   "start": 1797526800,
-   "end": 1798736400,
+   "startDate": "2027/01/01",
+   "endDate": "2027/01/07",
+   "start": 1798736400,
+   "end": 1799341200,
    "products": [
     {
-     "id": "E493521-000",
-     "name": "히트텍캐시미어블렌드립하이넥T(긴팔)",
-     "gender": "WOMEN",
-     "price": 29900,
-     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/493521/item/krgoods_61_493521_3x4.jpg",
-     "url": "https://www.uniqlo.com/kr/ko/products/E493521-000/00",
-     "rating": 4.7,
-     "reviews": 36
-    },
-    {
-     "id": "E487201-000",
-     "name": "히트텍캐시미어블렌드레깅스(10부)엑스트라웜",
-     "gender": "WOMEN",
-     "price": 19900,
-     "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/487201/item/goods_09_487201_3x4.jpg",
-     "url": "https://www.uniqlo.com/kr/ko/products/E487201-000/00",
-     "rating": 4.8,
-     "reviews": 193
-    },
-    {
-     "id": "E487175-000",
-     "name": "히트텍캐시미어블렌드타이즈(엑스트라웜)",
+     "id": "E492651-000",
+     "name": "옥스포드셔츠(스트라이프)B",
      "gender": "MEN",
-     "price": 19900,
-     "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/487175/item/goods_09_487175_3x4.jpg",
-     "url": "https://www.uniqlo.com/kr/ko/products/E487175-000/00",
-     "rating": 4.8,
-     "reviews": 95
-    },
-    {
-     "id": "E485828-000",
-     "name": "히트텍캐시미어블렌드U넥T(긴팔)엑스트라웜",
-     "gender": "WOMEN",
-     "price": 19900,
-     "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/485828/item/goods_18_485828_3x4.jpg",
-     "url": "https://www.uniqlo.com/kr/ko/products/E485828-000/00",
+     "price": 29900,
+     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/492651/item/krgoods_63_492651_3x4.jpg",
+     "url": "https://www.uniqlo.com/kr/ko/products/E492651-000/00",
      "rating": 0,
      "reviews": 0
     },
     {
-     "id": "E481442-000",
-     "name": "히트텍캐시미어블렌드터틀넥T(9부)엑스트라웜",
+     "id": "E492538-000",
+     "name": "스트레이트진(셀비지·다리길이78.5cm)",
      "gender": "MEN",
-     "price": 19900,
-     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/481442/item/krgoods_79_481442_3x4.jpg",
-     "url": "https://www.uniqlo.com/kr/ko/products/E481442-000/00",
+     "price": 49900,
+     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/492538/item/krgoods_69_492538_3x4.jpg",
+     "url": "https://www.uniqlo.com/kr/ko/products/E492538-000/00",
      "rating": 4.8,
-     "reviews": 431
+     "reviews": 41
     },
     {
-     "id": "E481441-000",
-     "name": "히트텍캐시미어블렌드크루넥T(9부)엑스트라웜",
+     "id": "E489368-000",
+     "name": "스트레이트진(데미지·다리길이84cm·긴기장)",
      "gender": "MEN",
-     "price": 19900,
-     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/481441/item/krgoods_34_481441_3x4.jpg",
-     "url": "https://www.uniqlo.com/kr/ko/products/E481441-000/00",
-     "rating": 4.8,
-     "reviews": 513
+     "price": 49900,
+     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/489368/item/krgoods_65_489368_3x4.jpg",
+     "url": "https://www.uniqlo.com/kr/ko/products/E489368-000/00",
+     "rating": 5,
+     "reviews": 2
     },
     {
-     "id": "E480342-000",
-     "name": "히트텍캐시미어블렌드U넥T(긴팔)엑스트라웜",
-     "gender": "WOMEN",
-     "price": 19900,
-     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/480342/item/krgoods_30_480342_3x4.jpg",
-     "url": "https://www.uniqlo.com/kr/ko/products/E480342-000/00",
-     "rating": 4.8,
-     "reviews": 189
-    },
-    {
-     "id": "E479467-000",
-     "name": "히트텍코튼타이즈(엑스트라웜)",
-     "gender": "MEN",
-     "price": 19900,
-     "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/479467/item/goods_08_479467_3x4.jpg",
-     "url": "https://www.uniqlo.com/kr/ko/products/E479467-000/00",
-     "rating": 4.7,
-     "reviews": 279
-    },
-    {
-     "id": "E479450-000",
-     "name": "히트텍코튼크루넥T(9부)엑스트라웜",
-     "gender": "MEN",
-     "price": 19900,
-     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/479450/item/krgoods_08_479450_3x4.jpg",
-     "url": "https://www.uniqlo.com/kr/ko/products/E479450-000/00",
-     "rating": 4.8,
-     "reviews": 381
-    },
-    {
-     "id": "E478637-000",
-     "name": "KIDS히트텍엑스트라웜코튼레깅스",
-     "gender": "KIDS",
-     "price": 14900,
-     "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/478637/item/goods_09_478637_3x4.jpg",
-     "url": "https://www.uniqlo.com/kr/ko/products/E478637-000/00",
-     "rating": 4.8,
-     "reviews": 87
-    },
-    {
-     "id": "E478628-000",
-     "name": "KIDS히트텍엑스트라웜코튼크루넥T(긴팔)",
-     "gender": "KIDS",
-     "price": 14900,
-     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/478628/item/krgoods_70_478628_3x4.jpg",
-     "url": "https://www.uniqlo.com/kr/ko/products/E478628-000/00",
-     "rating": 4.8,
-     "reviews": 96
-    },
-    {
-     "id": "E471601-000",
-     "name": "히트텍캐시미어블렌드터틀넥T(긴팔)엑스트라웜",
-     "gender": "WOMEN",
-     "price": 19900,
-     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/471601/item/krgoods_31_471601_3x4.jpg",
-     "url": "https://www.uniqlo.com/kr/ko/products/E471601-000/00",
-     "rating": 4.8,
-     "reviews": 2180
-    },
-    {
-     "id": "E469956-000",
-     "name": "후리스풀집재킷(컬러블록)",
-     "gender": "UNISEX",
-     "price": 29900,
-     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/469956/item/krgoods_69_469956_3x4.jpg",
-     "url": "https://www.uniqlo.com/kr/ko/products/E469956-000/00",
-     "rating": 4.7,
-     "reviews": 450
-    },
-    {
-     "id": "E469765-000",
-     "name": "히트텍캐시미어블렌드크루넥T(긴팔)엑스트라웜",
-     "gender": "WOMEN",
-     "price": 19900,
-     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/469765/item/krgoods_78_469765_3x4.jpg",
-     "url": "https://www.uniqlo.com/kr/ko/products/E469765-000/00",
-     "rating": 4.8,
-     "reviews": 741
-    },
-    {
-     "id": "E450195-000",
-     "name": "후리스풀집재킷",
-     "gender": "UNISEX",
-     "price": 29900,
-     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/450195/item/krgoods_09_450195_3x4.jpg",
-     "url": "https://www.uniqlo.com/kr/ko/products/E450195-000/00",
-     "rating": 4.7,
-     "reviews": 1317
-    },
-    {
-     "id": "E449753-000",
-     "name": "플러피얀후리스풀집재킷",
-     "gender": "WOMEN",
-     "price": 29900,
-     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/449753/item/krgoods_01_449753_3x4.jpg",
-     "url": "https://www.uniqlo.com/kr/ko/products/E449753-000/00",
-     "rating": 4.7,
-     "reviews": 964
-    }
-   ],
-   "count": 16
-  },
-  {
-   "key": "limitedOffer:1798131600:1798736400",
-   "label": "기간한정가격",
-   "startDate": "2026/12/25",
-   "endDate": "2026/12/31",
-   "start": 1798131600,
-   "end": 1798736400,
-   "products": [
-    {
-     "id": "E491181-000",
-     "name": "KIDS PUFFTECH워셔블파카",
-     "gender": "KIDS",
-     "price": 29900,
-     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491181/item/krgoods_10_491181_3x4.jpg",
-     "url": "https://www.uniqlo.com/kr/ko/products/E491181-000/00",
-     "rating": 4.9,
-     "reviews": 40
-    },
-    {
-     "id": "E489557-000",
-     "name": "배럴레그진(다리길이84cm·긴기장)",
+     "id": "E489367-000",
+     "name": "스트레이트진(데미지·다리길이78.5cm)",
      "gender": "UNISEX",
      "price": 49900,
-     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/489557/item/krgoods_09_489557_3x4.jpg",
-     "url": "https://www.uniqlo.com/kr/ko/products/E489557-000/00",
-     "rating": 0,
-     "reviews": 0
+     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/489367/item/krgoods_65_489367_3x4.jpg",
+     "url": "https://www.uniqlo.com/kr/ko/products/E489367-000/00",
+     "rating": 4.8,
+     "reviews": 74
     },
     {
-     "id": "E488743-000",
-     "name": "배럴레그진(다리길이74~77cm)",
-     "gender": "UNISEX",
-     "price": 49900,
-     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488743/item/krgoods_69_488743_3x4.jpg",
-     "url": "https://www.uniqlo.com/kr/ko/products/E488743-000/00",
-     "rating": 4.9,
-     "reviews": 281
-    },
-    {
-     "id": "E486444-000",
-     "name": "BT플러피얀후리스풀집재킷",
+     "id": "E488775-000",
+     "name": "BT웜라인팬츠",
      "gender": "BABY",
      "price": 14900,
-     "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/486444/item/goods_01_486444_3x4.jpg",
-     "url": "https://www.uniqlo.com/kr/ko/products/E486444-000/00",
+     "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488775/item/goods_56_488775_3x4.jpg",
+     "url": "https://www.uniqlo.com/kr/ko/products/E488775-000/00",
+     "rating": 4.8,
+     "reviews": 16
+    },
+    {
+     "id": "E488686-000",
+     "name": "스트레이트진(셀비지·다리길이84cm·긴기장)",
+     "gender": "MEN",
+     "price": 49900,
+     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488686/item/krgoods_69_488686_3x4.jpg",
+     "url": "https://www.uniqlo.com/kr/ko/products/E488686-000/00",
      "rating": 5,
+     "reviews": 4
+    },
+    {
+     "id": "E488685-000",
+     "name": "스트레이트진(다리길이84cm·긴기장)",
+     "gender": "MEN",
+     "price": 49900,
+     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488685/item/krgoods_01_488685_3x4.jpg",
+     "url": "https://www.uniqlo.com/kr/ko/products/E488685-000/00",
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "E488684-000",
+     "name": "스트레이트진(셀비지)",
+     "gender": "UNISEX",
+     "price": 49900,
+     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488684/item/krgoods_69_488684_3x4.jpg",
+     "url": "https://www.uniqlo.com/kr/ko/products/E488684-000/00",
+     "rating": 4.7,
+     "reviews": 104
+    },
+    {
+     "id": "E488302-000",
+     "name": "보아후리스릴랙스가디건",
+     "gender": "WOMEN",
+     "price": 29900,
+     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488302/item/krgoods_01_488302_3x4.jpg",
+     "url": "https://www.uniqlo.com/kr/ko/products/E488302-000/00",
+     "rating": 4.8,
+     "reviews": 176
+    },
+    {
+     "id": "E488298-000",
+     "name": "후드립T(긴팔)",
+     "gender": "WOMEN",
+     "price": 19900,
+     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488298/item/krgoods_03_488298_3x4.jpg",
+     "url": "https://www.uniqlo.com/kr/ko/products/E488298-000/00",
+     "rating": 4.8,
+     "reviews": 678
+    },
+    {
+     "id": "E487742-000",
+     "name": "스트레이트진(다리길이78.5cm)",
+     "gender": "MEN",
+     "price": 49900,
+     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/487742/item/krgoods_30_487742_3x4.jpg",
+     "url": "https://www.uniqlo.com/kr/ko/products/E487742-000/00",
+     "rating": 4.8,
+     "reviews": 265
+    },
+    {
+     "id": "E487408-000",
+     "name": "PUFFTECH재킷",
+     "gender": "WOMEN",
+     "price": 49900,
+     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/487408/item/krgoods_05_487408_3x4.jpg",
+     "url": "https://www.uniqlo.com/kr/ko/products/E487408-000/00",
+     "rating": 4.5,
+     "reviews": 60
+    },
+    {
+     "id": "E487206-000",
+     "name": "스트레이트진(다리길이78.5cm)",
+     "gender": "UNISEX",
+     "price": 49900,
+     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/487206/item/krgoods_03_487206_3x4.jpg",
+     "url": "https://www.uniqlo.com/kr/ko/products/E487206-000/00",
+     "rating": 4.8,
+     "reviews": 147
+    },
+    {
+     "id": "E486629-000",
+     "name": "KIDS웜라인팬츠(데님)",
+     "gender": "KIDS",
+     "price": 24900,
+     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486629/item/krgoods_68_486629_3x4.jpg",
+     "url": "https://www.uniqlo.com/kr/ko/products/E486629-000/00",
+     "rating": 4.5,
      "reviews": 22
     },
     {
-     "id": "E486443-000",
-     "name": "BT플러피얀후리스풀집재킷(컬러블록)",
+     "id": "E486578-000",
+     "name": "옥스포드셔츠(스트라이프)",
+     "gender": "MEN",
+     "price": 29900,
+     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486578/item/krgoods_41_486578_3x4.jpg",
+     "url": "https://www.uniqlo.com/kr/ko/products/E486578-000/00",
+     "rating": 4.8,
+     "reviews": 30
+    },
+    {
+     "id": "E486447-000",
+     "name": "BT히트텍코튼레깅스",
      "gender": "BABY",
-     "price": 14900,
-     "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/486443/item/goods_43_486443_3x4.jpg",
-     "url": "https://www.uniqlo.com/kr/ko/products/E486443-000/00",
-     "rating": 5,
+     "price": 7900,
+     "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/486447/item/goods_01_486447_3x4.jpg",
+     "url": "https://www.uniqlo.com/kr/ko/products/E486447-000/00",
+     "rating": 4.6,
      "reviews": 11
     },
     {
-     "id": "E484807-000",
-     "name": "배기배럴레그진(다리길이80cm·긴기장)",
-     "gender": "UNISEX",
+     "id": "E486171-000",
+     "name": "PUFFTECH재킷",
+     "gender": "MEN",
      "price": 49900,
-     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/484807/item/krgoods_37_484807_3x4.jpg",
-     "url": "https://www.uniqlo.com/kr/ko/products/E484807-000/00",
+     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486171/item/krgoods_69_486171_3x4.jpg",
+     "url": "https://www.uniqlo.com/kr/ko/products/E486171-000/00",
+     "rating": 4.6,
+     "reviews": 59
+    },
+    {
+     "id": "E486108-000",
+     "name": "웜보아스웨트팬츠(다리길이73~79cm·긴기장)",
+     "gender": "MEN",
+     "price": 29900,
+     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486108/item/krgoods_08_486108_3x4.jpg",
+     "url": "https://www.uniqlo.com/kr/ko/products/E486108-000/00",
+     "rating": 4.6,
+     "reviews": 9
+    },
+    {
+     "id": "E486107-000",
+     "name": "웜보아스웨트팬츠(다리길이70~76cm)",
+     "gender": "MEN",
+     "price": 29900,
+     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486107/item/krgoods_04_486107_3x4.jpg",
+     "url": "https://www.uniqlo.com/kr/ko/products/E486107-000/00",
      "rating": 4.7,
-     "reviews": 111
+     "reviews": 45
     },
     {
-     "id": "E479000-000",
-     "name": "배기배럴레그진(다리길이75cm)",
-     "gender": "WOMEN",
-     "price": 49900,
-     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/479000/item/krgoods_67_479000_3x4.jpg",
-     "url": "https://www.uniqlo.com/kr/ko/products/E479000-000/00",
+     "id": "E482766-000",
+     "name": "와플헨리넥T",
+     "gender": "UNISEX",
+     "price": 19900,
+     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/482766/item/krgoods_66_482766_3x4.jpg",
+     "url": "https://www.uniqlo.com/kr/ko/products/E482766-000/00",
      "rating": 4.8,
-     "reviews": 2099
+     "reviews": 478
     },
     {
-     "id": "E478434-000",
-     "name": "BT플러피얀후리스풀집재킷",
+     "id": "E478652-000",
+     "name": "KIDS히트텍울트라웜레깅스",
+     "gender": "KIDS",
+     "price": 19900,
+     "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/478652/item/goods_08_478652_3x4.jpg",
+     "url": "https://www.uniqlo.com/kr/ko/products/E478652-000/00",
+     "rating": 5,
+     "reviews": 17
+    },
+    {
+     "id": "E478634-000",
+     "name": "KIDS히트텍울트라웜크루넥T(긴팔)",
+     "gender": "KIDS",
+     "price": 19900,
+     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/478634/item/krgoods_08_478634_3x4.jpg",
+     "url": "https://www.uniqlo.com/kr/ko/products/E478634-000/00",
+     "rating": 4.8,
+     "reviews": 14
+    },
+    {
+     "id": "E478444-000",
+     "name": "BT히트텍코튼크루넥T(긴팔)",
      "gender": "BABY",
-     "price": 14900,
-     "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/478434/item/goods_01_478434_3x4.jpg",
-     "url": "https://www.uniqlo.com/kr/ko/products/E478434-000/00",
+     "price": 7900,
+     "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/478444/item/goods_01_478444_3x4.jpg",
+     "url": "https://www.uniqlo.com/kr/ko/products/E478444-000/00",
      "rating": 4.9,
      "reviews": 60
     },
     {
-     "id": "E478123-000",
-     "name": "KIDS PUFFTECH워셔블파카A",
+     "id": "E478168-000",
+     "name": "KIDS플러피후리스풀집재킷",
      "gender": "KIDS",
-     "price": 29900,
-     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/478123/item/krgoods_57_478123_3x4.jpg",
-     "url": "https://www.uniqlo.com/kr/ko/products/E478123-000/00",
+     "price": 14900,
+     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/478168/item/krgoods_10_478168_3x4.jpg",
+     "url": "https://www.uniqlo.com/kr/ko/products/E478168-000/00",
+     "rating": 4.8,
+     "reviews": 228
+    },
+    {
+     "id": "E478140-000",
+     "name": "KIDS보아스웨트팬츠",
+     "gender": "KIDS",
+     "price": 14900,
+     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/478140/item/krgoods_02_478140_3x4.jpg",
+     "url": "https://www.uniqlo.com/kr/ko/products/E478140-000/00",
+     "rating": 4.8,
+     "reviews": 222
+    },
+    {
+     "id": "E478127-000",
+     "name": "KIDS웜라인팬츠",
+     "gender": "KIDS",
+     "price": 24900,
+     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/478127/item/krgoods_09_478127_3x4.jpg",
+     "url": "https://www.uniqlo.com/kr/ko/products/E478127-000/00",
      "rating": 4.9,
-     "reviews": 546
+     "reviews": 339
     },
     {
-     "id": "E469836-000",
-     "name": "히트텍레깅스(10부)",
-     "gender": "WOMEN",
-     "price": 9900,
-     "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/469836/item/goods_08_469836_3x4.jpg",
-     "url": "https://www.uniqlo.com/kr/ko/products/E469836-000/00",
+     "id": "E477345-000",
+     "name": "저지배럴레그팬츠(다리길이77cm·긴기장)",
+     "gender": "UNISEX",
+     "price": 39900,
+     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/477345/item/krgoods_74_477345_3x4.jpg",
+     "url": "https://www.uniqlo.com/kr/ko/products/E477345-000/00",
      "rating": 4.8,
-     "reviews": 683
+     "reviews": 393
     },
     {
-     "id": "E469742-000",
-     "name": "히트텍크루넥T(긴팔)",
+     "id": "E476209-000",
+     "name": "스트레이트진",
      "gender": "WOMEN",
-     "price": 9900,
-     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/469742/item/krgoods_08_469742_3x4.jpg",
-     "url": "https://www.uniqlo.com/kr/ko/products/E469742-000/00",
-     "rating": 4.8,
-     "reviews": 564
+     "price": 49900,
+     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/476209/item/krgoods_63_476209_3x4.jpg",
+     "url": "https://www.uniqlo.com/kr/ko/products/E476209-000/00",
+     "rating": 4.7,
+     "reviews": 455
     },
     {
-     "id": "E469740-000",
-     "name": "히트텍U넥T(8부)",
+     "id": "E475344-000",
+     "name": "저지배럴레그팬츠(다리길이70~72cm)",
      "gender": "WOMEN",
-     "price": 9900,
-     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/469740/item/krgoods_09_469740_3x4.jpg",
-     "url": "https://www.uniqlo.com/kr/ko/products/E469740-000/00",
+     "price": 39900,
+     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/475344/item/krgoods_74_475344_3x4.jpg",
+     "url": "https://www.uniqlo.com/kr/ko/products/E475344-000/00",
      "rating": 4.8,
-     "reviews": 452
+     "reviews": 4492
     },
     {
-     "id": "E461013-000",
-     "name": "히트텍타이즈",
+     "id": "E452298-000",
+     "name": "옥스포드셔츠(스트라이프)",
+     "gender": "UNISEX",
+     "price": 29900,
+     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/452298/item/krgoods_65_452298_3x4.jpg",
+     "url": "https://www.uniqlo.com/kr/ko/products/E452298-000/00",
+     "rating": 4.8,
+     "reviews": 184
+    },
+    {
+     "id": "E450259-000",
+     "name": "옥스포드셔츠",
+     "gender": "UNISEX",
+     "price": 29900,
+     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/450259/item/krgoods_51_450259_3x4.jpg",
+     "url": "https://www.uniqlo.com/kr/ko/products/E450259-000/00",
+     "rating": 4.7,
+     "reviews": 486
+    },
+    {
+     "id": "E450179-000",
+     "name": "소프트브러시드크루넥T(긴팔)",
      "gender": "MEN",
-     "price": 9900,
-     "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/461013/item/goods_08_461013_3x4.jpg",
-     "url": "https://www.uniqlo.com/kr/ko/products/E461013-000/00",
-     "rating": 4.8,
-     "reviews": 518
-    },
-    {
-     "id": "E461003-000",
-     "name": "히트텍크루넥T(9부)",
-     "gender": "MEN",
-     "price": 9900,
-     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/461003/item/krgoods_09_461003_3x4.jpg",
-     "url": "https://www.uniqlo.com/kr/ko/products/E461003-000/00",
-     "rating": 4.8,
-     "reviews": 654
-    },
-    {
-     "id": "E458788-000",
-     "name": "KIDS히트텍레깅스",
-     "gender": "KIDS",
-     "price": 7900,
-     "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/458788/item/goods_09_458788_3x4.jpg",
-     "url": "https://www.uniqlo.com/kr/ko/products/E458788-000/00",
-     "rating": 4.8,
-     "reviews": 183
+     "price": 19900,
+     "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/450179/item/krgoods_69_450179_3x4.jpg",
+     "url": "https://www.uniqlo.com/kr/ko/products/E450179-000/00",
+     "rating": 4.6,
+     "reviews": 467
     }
    ],
-   "count": 15
+   "count": 32
   },
   {
    "key": "limitedOffer:1798131600:1799341200",
@@ -492,7 +491,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/469871/item/krgoods_38_469871_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E469871-000/00",
      "rating": 4.8,
-     "reviews": 582
+     "reviews": 583
     },
     {
      "id": "E469411-000",
@@ -502,7 +501,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/469411/item/krgoods_69_469411_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E469411-000/00",
      "rating": 4.8,
-     "reviews": 802
+     "reviews": 805
     },
     {
      "id": "E450536-000",
@@ -519,6 +518,54 @@
   }
  ],
  "discount": [
+  {
+   "id": "E491181-000",
+   "name": "KIDS PUFFTECH워셔블파카",
+   "gender": "KIDS",
+   "price": 39900,
+   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491181/item/krgoods_10_491181_3x4.jpg",
+   "url": "https://www.uniqlo.com/kr/ko/products/E491181-000/00",
+   "rating": 4.9,
+   "reviews": 41,
+   "since": "2027/01/01",
+   "sinceTs": 1798736400
+  },
+  {
+   "id": "E486444-000",
+   "name": "BT플러피얀후리스풀집재킷",
+   "gender": "BABY",
+   "price": 19900,
+   "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/486444/item/goods_01_486444_3x4.jpg",
+   "url": "https://www.uniqlo.com/kr/ko/products/E486444-000/00",
+   "rating": 5,
+   "reviews": 23,
+   "since": "2027/01/01",
+   "sinceTs": 1798736400
+  },
+  {
+   "id": "E486443-000",
+   "name": "BT플러피얀후리스풀집재킷(컬러블록)",
+   "gender": "BABY",
+   "price": 19900,
+   "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/486443/item/goods_43_486443_3x4.jpg",
+   "url": "https://www.uniqlo.com/kr/ko/products/E486443-000/00",
+   "rating": 5,
+   "reviews": 11,
+   "since": "2027/01/01",
+   "sinceTs": 1798736400
+  },
+  {
+   "id": "E478123-000",
+   "name": "KIDS PUFFTECH워셔블파카A",
+   "gender": "KIDS",
+   "price": 39900,
+   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/478123/item/krgoods_57_478123_3x4.jpg",
+   "url": "https://www.uniqlo.com/kr/ko/products/E478123-000/00",
+   "rating": 4.9,
+   "reviews": 548,
+   "since": "2027/01/01",
+   "sinceTs": 1798736400
+  },
   {
    "id": "E493385-000",
    "name": "GIRLS히트텍니트미튼",
@@ -551,7 +598,7 @@
    "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/492772/item/krgoods_10_492772_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E492772-000/00",
    "rating": 4.9,
-   "reviews": 27,
+   "reviews": 29,
    "since": "2026/12/29",
    "sinceTs": 1798477200
   },
@@ -611,7 +658,7 @@
    "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/492179/item/krgoods_26_492179_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E492179-000/01",
    "rating": 4.7,
-   "reviews": 109,
+   "reviews": 111,
    "since": "2026/12/29",
    "sinceTs": 1798477200
   },
@@ -1018,8 +1065,8 @@
    "price": 79900,
    "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/490438/item/krgoods_00_490438_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E490438-000/00",
-   "rating": 5,
-   "reviews": 3,
+   "rating": 4.7,
+   "reviews": 4,
    "since": "2026/12/29",
    "sinceTs": 1798477200
   },
@@ -1067,7 +1114,7 @@
    "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/489417/item/krgoods_69_489417_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E489417-000/00",
    "rating": 4.8,
-   "reviews": 28,
+   "reviews": 29,
    "since": "2026/12/29",
    "sinceTs": 1798477200
   },
@@ -1079,7 +1126,7 @@
    "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/489372/item/krgoods_69_489372_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E489372-000/00",
    "rating": 4.7,
-   "reviews": 233,
+   "reviews": 234,
    "since": "2026/12/29",
    "sinceTs": 1798477200
   },
@@ -1168,18 +1215,6 @@
    "sinceTs": 1798477200
   },
   {
-   "id": "E488903-000",
-   "name": "BN퀼팅커버올(긴팔)컬러블록",
-   "gender": "BABY",
-   "price": 19900,
-   "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488903/item/goods_69_488903_3x4.jpg",
-   "url": "https://www.uniqlo.com/kr/ko/products/E488903-000/00",
-   "rating": 5,
-   "reviews": 4,
-   "since": "2026/12/29",
-   "sinceTs": 1798477200
-  },
-  {
    "id": "E488902-000",
    "name": "BN퀼팅커버올(긴팔)칼라",
    "gender": "BABY",
@@ -1202,45 +1237,20 @@
    "reviews": 50,
    "since": "2026/12/29",
    "sinceTs": 1798477200
-  },
-  {
-   "id": "E488817-000",
-   "name": "히트텍미튼(패디드)",
-   "gender": "WOMEN",
-   "price": 12900,
-   "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488817/item/goods_09_488817_3x4.jpg",
-   "url": "https://www.uniqlo.com/kr/ko/products/E488817-000/00",
-   "rating": 5,
-   "reviews": 4,
-   "since": "2026/12/29",
-   "sinceTs": 1798477200
-  },
-  {
-   "id": "E488793-000",
-   "name": "이지케어소프트셔츠(체크)",
-   "gender": "MEN",
-   "price": 39900,
-   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488793/item/krgoods_36_488793_3x4.jpg",
-   "url": "https://www.uniqlo.com/kr/ko/products/E488793-000/01",
-   "rating": 4.8,
-   "reviews": 52,
-   "since": "2026/12/29",
-   "sinceTs": 1798477200
-  },
-  {
-   "id": "E488793-000",
-   "name": "이지케어소프트셔츠(체크)",
-   "gender": "MEN",
-   "price": 29900,
-   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488793/item/krgoods_36_488793_3x4.jpg",
-   "url": "https://www.uniqlo.com/kr/ko/products/E488793-000/02",
-   "rating": 4.8,
-   "reviews": 52,
-   "since": "2026/12/29",
-   "sinceTs": 1798477200
   }
  ],
  "history": [
+  {
+   "key": "limitedOffer:1798736400:1799341200",
+   "label": "기간한정가격",
+   "startDate": "2027/01/01",
+   "endDate": "2027/01/07",
+   "start": 1798736400,
+   "end": 1799341200,
+   "firstSeen": "2027-01-01T03:38:57+09:00",
+   "maxCount": 32,
+   "lastSeen": "2027-01-01T03:38:57+09:00"
+  },
   {
    "key": "limitedOffer:1798131600:1798736400",
    "label": "기간한정가격",
@@ -1261,7 +1271,7 @@
    "end": 1799341200,
    "firstSeen": "2026-12-25T03:40:42+09:00",
    "maxCount": 11,
-   "lastSeen": "2026-12-31T19:39:27+09:00"
+   "lastSeen": "2027-01-01T03:38:57+09:00"
   },
   {
    "key": "limitedOffer:1797526800:1798131600",
