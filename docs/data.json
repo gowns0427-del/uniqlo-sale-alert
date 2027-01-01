@@ -1,9 +1,9 @@
 {
- "updatedAt": "2027-01-01T03:38:57+09:00",
+ "updatedAt": "2027-01-01T09:22:48+09:00",
  "bigSaleThreshold": 80,
  "status": {
   "limitedOfferCount": 43,
-  "discountCount": 485,
+  "discountCount": 483,
   "bigSale": false
  },
  "flagCounts": [
@@ -20,12 +20,12 @@
   {
    "code": "discount",
    "name": "가격인하",
-   "count": 485
+   "count": 483
   },
   {
    "code": "colorSizeLimitedPrice",
    "name": "옵션할인",
-   "count": 82
+   "count": 81
   },
   {
    "code": "salesStart",
@@ -50,7 +50,7 @@
   {
    "code": "limitedStore",
    "name": "일부매장제품",
-   "count": 460
+   "count": 459
   },
   {
    "code": "extraLargeStoreOnly",
@@ -160,7 +160,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488302/item/krgoods_01_488302_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E488302-000/00",
      "rating": 4.8,
-     "reviews": 176
+     "reviews": 177
     },
     {
      "id": "E488298-000",
@@ -360,7 +360,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/475344/item/krgoods_74_475344_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E475344-000/00",
      "rating": 4.8,
-     "reviews": 4492
+     "reviews": 4490
     },
     {
      "id": "E452298-000",
@@ -441,7 +441,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486176/item/krgoods_05_486176_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E486176-000/00",
      "rating": 4.7,
-     "reviews": 88
+     "reviews": 89
     },
     {
      "id": "E481224-000",
@@ -491,7 +491,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/469871/item/krgoods_38_469871_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E469871-000/00",
      "rating": 4.8,
-     "reviews": 583
+     "reviews": 575
     },
     {
      "id": "E469411-000",
@@ -501,7 +501,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/469411/item/krgoods_69_469411_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E469411-000/00",
      "rating": 4.8,
-     "reviews": 805
+     "reviews": 806
     },
     {
      "id": "E450536-000",
@@ -523,7 +523,7 @@
    "name": "KIDS PUFFTECH워셔블파카",
    "gender": "KIDS",
    "price": 39900,
-   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491181/item/krgoods_10_491181_3x4.jpg",
+   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491181/item/krgoods_61_491181_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E491181-000/00",
    "rating": 4.9,
    "reviews": 41,
@@ -562,7 +562,7 @@
    "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/478123/item/krgoods_57_478123_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E478123-000/00",
    "rating": 4.9,
-   "reviews": 548,
+   "reviews": 540,
    "since": "2027/01/01",
    "sinceTs": 1798736400
   },
@@ -658,7 +658,7 @@
    "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/492179/item/krgoods_26_492179_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E492179-000/01",
    "rating": 4.7,
-   "reviews": 111,
+   "reviews": 112,
    "since": "2026/12/29",
    "sinceTs": 1798477200
   },
@@ -1249,7 +1249,7 @@
    "end": 1799341200,
    "firstSeen": "2027-01-01T03:38:57+09:00",
    "maxCount": 32,
-   "lastSeen": "2027-01-01T03:38:57+09:00"
+   "lastSeen": "2027-01-01T09:22:48+09:00"
   },
   {
    "key": "limitedOffer:1798131600:1798736400",
@@ -1271,7 +1271,7 @@
    "end": 1799341200,
    "firstSeen": "2026-12-25T03:40:42+09:00",
    "maxCount": 11,
-   "lastSeen": "2027-01-01T03:38:57+09:00"
+   "lastSeen": "2027-01-01T09:22:48+09:00"
   },
   {
    "key": "limitedOffer:1797526800:1798131600",
