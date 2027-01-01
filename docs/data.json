@@ -1,9 +1,9 @@
 {
- "updatedAt": "2027-01-02T02:18:00+09:00",
+ "updatedAt": "2027-01-02T08:30:08+09:00",
  "bigSaleThreshold": 80,
  "status": {
   "limitedOfferCount": 42,
-  "discountCount": 477,
+  "discountCount": 475,
   "bigSale": false
  },
  "flagCounts": [
@@ -20,12 +20,12 @@
   {
    "code": "discount",
    "name": "가격인하",
-   "count": 477
+   "count": 475
   },
   {
    "code": "colorSizeLimitedPrice",
    "name": "옵션할인",
-   "count": 82
+   "count": 81
   },
   {
    "code": "salesStart",
@@ -50,17 +50,17 @@
   {
    "code": "limitedStore",
    "name": "일부매장제품",
-   "count": 460
+   "count": 458
   },
   {
    "code": "extraLargeStoreOnly",
    "name": "리사이클 소재",
-   "count": 206
+   "count": 205
   },
   {
    "code": "unisex",
    "name": "UNISEX",
-   "count": 269
+   "count": 268
   }
  ],
  "periods": [
@@ -350,7 +350,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/476209/item/krgoods_63_476209_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E476209-000/00",
      "rating": 4.7,
-     "reviews": 455
+     "reviews": 454
     },
     {
      "id": "E475344-000",
@@ -471,7 +471,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/470118/item/goods_01_470118_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E470118-000/00",
      "rating": 4.8,
-     "reviews": 679
+     "reviews": 678
     },
     {
      "id": "E469871-000",
@@ -491,7 +491,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/469411/item/krgoods_69_469411_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E469411-000/00",
      "rating": 4.8,
-     "reviews": 810
+     "reviews": 796
     },
     {
      "id": "E450536-000",
@@ -1073,18 +1073,6 @@
    "sinceTs": 1798477200
   },
   {
-   "id": "E489482-000",
-   "name": "울블렌드해링턴재킷",
-   "gender": "WOMEN",
-   "price": 39900,
-   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/489482/item/krgoods_33_489482_3x4.jpg",
-   "url": "https://www.uniqlo.com/kr/ko/products/E489482-000/00",
-   "rating": 4.9,
-   "reviews": 15,
-   "since": "2026/12/29",
-   "sinceTs": 1798477200
-  },
-  {
    "id": "E489427-000",
    "name": "코튼볼륨슬리브셔츠(스트라이프)A",
    "gender": "WOMEN",
@@ -1205,18 +1193,6 @@
    "sinceTs": 1798477200
   },
   {
-   "id": "E488902-000",
-   "name": "BN퀼팅커버올(긴팔)칼라",
-   "gender": "BABY",
-   "price": 19900,
-   "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488902/item/goods_60_488902_3x4.jpg",
-   "url": "https://www.uniqlo.com/kr/ko/products/E488902-000/00",
-   "rating": 5,
-   "reviews": 1,
-   "since": "2026/12/29",
-   "sinceTs": 1798477200
-  },
-  {
    "id": "E488828-000",
    "name": "커버롤(데님)",
    "gender": "UNISEX",
@@ -1225,6 +1201,30 @@
    "url": "https://www.uniqlo.com/kr/ko/products/E488828-000/00",
    "rating": 4.8,
    "reviews": 50,
+   "since": "2026/12/29",
+   "sinceTs": 1798477200
+  },
+  {
+   "id": "E488817-000",
+   "name": "히트텍미튼(패디드)",
+   "gender": "WOMEN",
+   "price": 12900,
+   "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488817/item/goods_09_488817_3x4.jpg",
+   "url": "https://www.uniqlo.com/kr/ko/products/E488817-000/00",
+   "rating": 5,
+   "reviews": 4,
+   "since": "2026/12/29",
+   "sinceTs": 1798477200
+  },
+  {
+   "id": "E488793-000",
+   "name": "이지케어소프트셔츠(체크)",
+   "gender": "MEN",
+   "price": 39900,
+   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488793/item/krgoods_36_488793_3x4.jpg",
+   "url": "https://www.uniqlo.com/kr/ko/products/E488793-000/01",
+   "rating": 4.8,
+   "reviews": 54,
    "since": "2026/12/29",
    "sinceTs": 1798477200
   }
@@ -1239,7 +1239,7 @@
    "end": 1799341200,
    "firstSeen": "2027-01-01T03:38:57+09:00",
    "maxCount": 32,
-   "lastSeen": "2027-01-02T02:18:00+09:00"
+   "lastSeen": "2027-01-02T08:30:08+09:00"
   },
   {
    "key": "limitedOffer:1798131600:1798736400",
@@ -1261,7 +1261,7 @@
    "end": 1799341200,
    "firstSeen": "2026-12-25T03:40:42+09:00",
    "maxCount": 11,
-   "lastSeen": "2027-01-02T02:18:00+09:00"
+   "lastSeen": "2027-01-02T08:30:08+09:00"
   },
   {
    "key": "limitedOffer:1797526800:1798131600",
