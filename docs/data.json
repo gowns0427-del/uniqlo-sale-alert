@@ -1,9 +1,9 @@
 {
- "updatedAt": "2027-01-02T08:30:08+09:00",
+ "updatedAt": "2027-01-02T14:56:23+09:00",
  "bigSaleThreshold": 80,
  "status": {
   "limitedOfferCount": 42,
-  "discountCount": 475,
+  "discountCount": 491,
   "bigSale": false
  },
  "flagCounts": [
@@ -20,7 +20,7 @@
   {
    "code": "discount",
    "name": "가격인하",
-   "count": 475
+   "count": 491
   },
   {
    "code": "colorSizeLimitedPrice",
@@ -45,22 +45,22 @@
   {
    "code": "onlineOnly",
    "name": "온라인단독",
-   "count": 153
+   "count": 157
   },
   {
    "code": "limitedStore",
    "name": "일부매장제품",
-   "count": 458
+   "count": 462
   },
   {
    "code": "extraLargeStoreOnly",
    "name": "리사이클 소재",
-   "count": 205
+   "count": 209
   },
   {
    "code": "unisex",
    "name": "UNISEX",
-   "count": 268
+   "count": 276
   }
  ],
  "periods": [
@@ -160,7 +160,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488302/item/krgoods_01_488302_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E488302-000/00",
      "rating": 4.7,
-     "reviews": 183
+     "reviews": 184
     },
     {
      "id": "E488298-000",
@@ -170,7 +170,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488298/item/krgoods_03_488298_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E488298-000/00",
      "rating": 4.8,
-     "reviews": 681
+     "reviews": 682
     },
     {
      "id": "E487742-000",
@@ -270,7 +270,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/482766/item/krgoods_66_482766_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E482766-000/00",
      "rating": 4.8,
-     "reviews": 478
+     "reviews": 479
     },
     {
      "id": "E478652-000",
@@ -310,7 +310,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/478168/item/krgoods_10_478168_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E478168-000/00",
      "rating": 4.8,
-     "reviews": 228
+     "reviews": 230
     },
     {
      "id": "E478140-000",
@@ -330,7 +330,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/478127/item/krgoods_09_478127_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E478127-000/00",
      "rating": 4.9,
-     "reviews": 340
+     "reviews": 342
     },
     {
      "id": "E477345-000",
@@ -360,7 +360,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/475344/item/krgoods_74_475344_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E475344-000/00",
      "rating": 4.8,
-     "reviews": 4494
+     "reviews": 4495
     },
     {
      "id": "E450259-000",
@@ -370,7 +370,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/450259/item/krgoods_51_450259_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E450259-000/00",
      "rating": 4.7,
-     "reviews": 486
+     "reviews": 487
     },
     {
      "id": "E450179-000",
@@ -401,7 +401,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/489110/item/krgoods_27_489110_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E489110-000/00",
      "rating": 4.8,
-     "reviews": 193
+     "reviews": 194
     },
     {
      "id": "E486596-000",
@@ -431,7 +431,7 @@
      "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/486176/item/krgoods_05_486176_3x4.jpg",
      "url": "https://www.uniqlo.com/kr/ko/products/E486176-000/00",
      "rating": 4.7,
-     "reviews": 94
+     "reviews": 95
     },
     {
      "id": "E481224-000",
@@ -516,7 +516,7 @@
    "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491181/item/krgoods_61_491181_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E491181-000/00",
    "rating": 4.9,
-   "reviews": 41,
+   "reviews": 42,
    "since": "2027/01/01",
    "sinceTs": 1798736400
   },
@@ -552,7 +552,7 @@
    "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/478123/item/krgoods_57_478123_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E478123-000/00",
    "rating": 4.9,
-   "reviews": 540,
+   "reviews": 547,
    "since": "2027/01/01",
    "sinceTs": 1798736400
   },
@@ -648,7 +648,7 @@
    "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/492179/item/krgoods_26_492179_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E492179-000/01",
    "rating": 4.7,
-   "reviews": 116,
+   "reviews": 118,
    "since": "2026/12/29",
    "sinceTs": 1798477200
   },
@@ -769,6 +769,18 @@
    "url": "https://www.uniqlo.com/kr/ko/products/E491917-000/00",
    "rating": 4.7,
    "reviews": 4,
+   "since": "2026/12/29",
+   "sinceTs": 1798477200
+  },
+  {
+   "id": "E491915-000",
+   "name": "GU퍼피터치니트스트라이프크루넥가디건",
+   "gender": "WOMEN",
+   "price": 12900,
+   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491915/item/krgoods_48_491915_3x4.jpg",
+   "url": "https://www.uniqlo.com/kr/ko/products/E491915-000/00",
+   "rating": 4.6,
+   "reviews": 16,
    "since": "2026/12/29",
    "sinceTs": 1798477200
   },
@@ -1008,7 +1020,7 @@
    "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/491361/item/krgoods_49_491361_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E491361-000/00",
    "rating": 4.5,
-   "reviews": 16,
+   "reviews": 17,
    "since": "2026/12/29",
    "sinceTs": 1798477200
   },
@@ -1104,7 +1116,7 @@
    "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/489372/item/krgoods_69_489372_3x4.jpg",
    "url": "https://www.uniqlo.com/kr/ko/products/E489372-000/00",
    "rating": 4.7,
-   "reviews": 235,
+   "reviews": 236,
    "since": "2026/12/29",
    "sinceTs": 1798477200
   },
@@ -1215,18 +1227,6 @@
    "reviews": 4,
    "since": "2026/12/29",
    "sinceTs": 1798477200
-  },
-  {
-   "id": "E488793-000",
-   "name": "이지케어소프트셔츠(체크)",
-   "gender": "MEN",
-   "price": 39900,
-   "image": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/488793/item/krgoods_36_488793_3x4.jpg",
-   "url": "https://www.uniqlo.com/kr/ko/products/E488793-000/01",
-   "rating": 4.8,
-   "reviews": 54,
-   "since": "2026/12/29",
-   "sinceTs": 1798477200
   }
  ],
  "history": [
@@ -1239,7 +1239,7 @@
    "end": 1799341200,
    "firstSeen": "2027-01-01T03:38:57+09:00",
    "maxCount": 32,
-   "lastSeen": "2027-01-02T08:30:08+09:00"
+   "lastSeen": "2027-01-02T14:56:23+09:00"
   },
   {
    "key": "limitedOffer:1798131600:1798736400",
@@ -1261,7 +1261,7 @@
    "end": 1799341200,
    "firstSeen": "2026-12-25T03:40:42+09:00",
    "maxCount": 11,
-   "lastSeen": "2027-01-02T08:30:08+09:00"
+   "lastSeen": "2027-01-02T14:56:23+09:00"
   },
   {
    "key": "limitedOffer:1797526800:1798131600",
